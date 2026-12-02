@@ -15,8 +15,8 @@ window.TIENDA = {
 window.NOVEDADES = [
   { fecha:"2026-12-02", etiqueta:"Nuevo juego", etiqueta_en:"New game",
     titulo:"¡Llega CRONOMAPA, nuestro primer juego gratis!", titulo_en:"CRONOMAPA is here, our first free game!",
-    texto:"Un juego educativo de historia y geografía para toda la familia: viaja por 20 épocas, de los dinosaurios a la Luna, encuentra cada lugar en el mapa del mundo y repara la máquina del tiempo de la Dra. Brújula. Gratis, sin anuncios, en español e inglés, y se instala como una app en el móvil, la tablet o el ordenador.",
-    texto_en:"An educational history and geography game for the whole family: travel through 20 eras, from the dinosaurs to the Moon, find each place on the world map and repair Dr. Compass’s time machine. Free, no ads, in English and Spanish, and it installs as an app on your phone, tablet or computer." },
+    texto:"Un juego educativo de historia y geografía para niños de 6 a 12 años, totalmente gratis en la web: viaja por 20 épocas, de los dinosaurios a la Luna, encuentra cada lugar en el mapa del mundo y repara la máquina del tiempo de la Dra. Brújula. Gratis, sin anuncios, en español e inglés, y se instala como una app en el móvil, la tablet o el ordenador.",
+    texto_en:"An educational history and geography game for kids aged 6 to 12, completely free on the web: travel through 20 eras, from the dinosaurs to the Moon, find each place on the world map and repair Dr. Compass’s time machine. Free, no ads, in English and Spanish, and it installs as an app on your phone, tablet or computer." },
   { fecha:"2026-11-22", etiqueta:"Anuncio", etiqueta_en:"Announcement",
     titulo:"Presentamos Cronos City, nuestro próximo juego", titulo_en:"Introducing Cronos City, our next game",
     texto:"Ya estamos trabajando en nuestro tercer juego: construye tu ciudad, vive la vida de sus habitantes y conquista ciudades rivales a través de 10 eras, de la Prehistoria al futuro. Todavía no tiene fecha: síguenos en itch.io para enterarte primero.",
@@ -49,9 +49,9 @@ window.NOVEDADES = [
    Cada uno: {texto, texto_en, url}; añade ancla:true para "#seccion" o interno:true para rutas de la web. */
 window.PROYECTOS = [
   { titulo:"CRONOMAPA", titulo_en:"CRONOMAPA",
-    texto:"Juego educativo y gratuito de historia y geografía: viaja por 20 épocas, encuentra cada lugar en el mapa y repara la máquina del tiempo. Sin anuncios y se instala como app.",
-    texto_en:"A free educational history and geography game: travel through 20 eras, find each place on the map and repair the time machine. No ads, and it installs as an app.",
-    status:"live", chips:["Educativo","Familias","Gratis"], chips_en:["Educational","Families","Free"],
+    texto:"Juego educativo y gratuito de historia y geografía para niños de 6 a 12 años: viaja por 20 épocas, encuentra cada lugar en el mapa y repara la máquina del tiempo. Sin anuncios y se instala como app.",
+    texto_en:"A free educational history and geography game for kids aged 6 to 12: travel through 20 eras, find each place on the map and repair the time machine. No ads, and it installs as an app.",
+    status:"live", chips:["Gratis","Educativo","6-12 años"], chips_en:["Free","Educational","Ages 6-12"],
     imagen:"assets/img/cronomapa/portada-es.webp", imagen_en:"assets/img/cronomapa/portada-en.webp",
     enlaces:[ {texto:"Descubrir", texto_en:"Discover", url:"cronomapa/", url_en:"cronomapa/", pagina:true},
               {texto:"Instalar la app", texto_en:"Install the app", url:"cronomapa/#instalar", url_en:"cronomapa/#instalar", pagina:true} ],
@@ -183,9 +183,9 @@ window.CARRUSEL = [
   { titulo:"CRONOMAPA", titulo_en:"CRONOMAPA", fuente:"", color:"#ffd24a",
     pagina:"cronomapa/", pagina_en:"cronomapa/",
     portada:"assets/img/cronomapa/portada-es.webp", portada_en:"assets/img/cronomapa/portada-en.webp",
-    texto:"Juego educativo de historia y geografía para toda la familia. Viaja por 20 épocas, encuentra el lugar en el mapa del mundo y repara la máquina del tiempo de la Dra. Brújula.",
-    texto_en:"An educational history and geography game for the whole family. Travel through 20 eras, find the place on the world map and repair Dr. Compass’s time machine.",
-    status:"live", tags:["Educativo","Historia","Geografía","Gratis"], tags_en:["Educational","History","Geography","Free"],
+    texto:"Juego educativo gratis de historia y geografía para niños de 6 a 12 años. Viaja por 20 épocas, encuentra el lugar en el mapa del mundo y repara la máquina del tiempo de la Dra. Brújula.",
+    texto_en:"A free educational history and geography game for kids aged 6 to 12. Travel through 20 eras, find the place on the world map and repair Dr. Compass’s time machine.",
+    status:"live", tags:["Gratis","Educativo","Niños 6-12","Historia y geografía"], tags_en:["Free","Educational","Kids 6-12","History & geography"],
     precio:"Gratis", precio_en:"Free", gratis:true,
     demo:"cronomapa/jugar/", extra:{texto:"📲 Instalar la app", texto_en:"📲 Install the app", url:"cronomapa/#instalar", url_en:"cronomapa/#instalar"},
     capturas:[
