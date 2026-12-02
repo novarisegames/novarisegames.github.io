@@ -626,3 +626,9 @@ footer{border-top:1px solid var(--line);padding:60px 0 40px;margin-top:40px}
 .gp-cm #cronomapa{padding-top:0}
 @media(max-width:900px){.cm-gal,.cm-eras{grid-template-columns:1fr 1fr}.cm-inst{grid-template-columns:1fr}.cm-hero-in{grid-template-columns:1fr;gap:28px}.cm-hero-img{order:-1;transform:none}.cm-hero{padding:30px 0 50px}}
 @media(max-width:520px){.cm-eras{grid-template-columns:1fr}}
+/* CRONOMAPA: guía didáctica */
+.cm-doc{margin-top:3.5rem;display:flex;align-items:center;justify-content:space-between;gap:1.5rem;padding:1.6rem 1.8rem;border-radius:18px;background:linear-gradient(135deg,rgba(242,193,78,.14),rgba(42,157,143,.12));border:1px solid rgba(242,193,78,.35)}
+.cm-doc h3{margin:.3rem 0 .4rem;font-size:1.35rem}
+.cm-doc p{margin:0;opacity:.85;max-width:60ch}
+.cm-doc .btn{flex:none}
+@media(max-width:700px){.cm-doc{flex-direction:column;align-items:flex-start}}

@@ -175,7 +175,9 @@ Para usar un dominio propio (por ejemplo `novarisegames.com`), añádelo en **Se
 - [x] Sección de novedades
 - [ ] Dominio propio
 
-## CRONOMAPA (juego educativo gratis)
+## CRONOMAPA
+
+Guía didáctica en PDF: `cronomapa/guia-docente.pdf` (fuente HTML en /home/claude/cm/guia/guia-es.html, se renderiza con Playwright). (juego educativo gratis)
 
 - **Juego:** `cronomapa/jugar/` (PWA instalable: `index.html`, `sw.js`, `manifest.webmanifest`, iconos, portadas, `brujula.png`, `musica.mp3`, `privacidad.html`). El juego no lleva GoatCounter ni ningún rastreador.
 - **Al actualizar el juego:** sustituye los archivos de `cronomapa/jugar/` y sube el número de versión en `sw.js` (`cronomapa-v17` → `cronomapa-v18`…) para que los móviles descarguen la versión nueva.
