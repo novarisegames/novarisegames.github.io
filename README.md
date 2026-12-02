@@ -174,3 +174,11 @@ Para usar un dominio propio (por ejemplo `novarisegames.com`), añádelo en **Se
 - [x] Versión en inglés (/en/)
 - [x] Sección de novedades
 - [ ] Dominio propio
+
+## CRONOMAPA (juego educativo gratis)
+
+- **Juego:** `cronomapa/jugar/` (PWA instalable: `index.html`, `sw.js`, `manifest.webmanifest`, iconos, portadas, `brujula.png`, `musica.mp3`, `privacidad.html`). El juego no lleva GoatCounter ni ningún rastreador.
+- **Al actualizar el juego:** sustituye los archivos de `cronomapa/jugar/` y sube el número de versión en `sw.js` (`cronomapa-v17` → `cronomapa-v18`…) para que los móviles descarguen la versión nueva.
+- **Páginas:** `cronomapa/` y `en/cronomapa/`, generadas con `build_cronomapa.py` (usa como plantilla la página de Tidebound; ejecutar después de `build_juegos.py`).
+- **Imágenes de la web:** `assets/img/cronomapa/` (portadas del carrusel, capturas, imágenes para compartir).
+- Aparece en el carrusel (`window.CARRUSEL`, con `gratis:true`), en Proyectos, en Novedades, en los menús «Juegos» y «Demos gratis», en el pie y en el asistente.

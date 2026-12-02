@@ -4,7 +4,7 @@
   const root=document.documentElement, LANG=(root.lang||'es').slice(0,2)==='en'?'en':'es', BASE=root.dataset.base||'';
   const HOME=LANG==='en'?BASE+'en/':BASE;
   const U={
-    demoRL:BASE+'demo/', demoTB:BASE+'tidebound/demo/',
+    demoRL:BASE+'demo/', demoTB:BASE+'tidebound/demo/', playCM:BASE+'cronomapa/jugar/', pCM:HOME+'cronomapa/', instCM:HOME+'cronomapa/#instalar',
     pRL:HOME+(LANG==='en'?'realms-of-legend/':'reinos-de-leyenda/'), pTB:HOME+'tidebound/',
     itchRL:'https://novarisegames.itch.io/reinos-de-leyenda', itchTB:'https://novarisegames.itch.io/tidebound', itch:'https://novarisegames.itch.io',
     cronos:HOME+'#cronos', faq:HOME+'#faq', comunidad:HOME+(LANG==='en'?'community/':'comunidad/'), prensa:HOME+(LANG==='en'?'press/':'prensa/'),
@@ -17,10 +17,10 @@
     {id:'hola',k:['hola','buenas','buenos dias','buenas tardes','hey','hello','hi','good morning'],
      r:L('¡Hola! 👋 Soy el asistente de NovaRise Games. Pregúntame lo que quieras sobre nuestros juegos: demos gratis, precio, cómo comprar, en qué dispositivos se juegan…','Hi! 👋 I\'m the NovaRise Games assistant. Ask me anything about our games: free demos, price, how to buy, which devices they run on…')},
     {id:'demo',k:['demo','gratis','gratuito','probar','prueba','jugar gratis','free','try','trial','sin pagar'],
-     r:L('Los dos juegos tienen <b>demo gratis en el navegador</b>, sin registrarte ni descargar nada:<br>• <b>Reinos de Leyenda</b>: los primeros 5 días de partida.<br>• <b>Tidebound</b>: 8 minutos en alta mar.','Both games have a <b>free browser demo</b>, no sign-up and nothing to download:<br>• <b>Realms of Legend</b>: the first 5 in-game days.<br>• <b>Tidebound</b>: 8 minutes at sea.'),
-     b:[[L('▶ Demo de Reinos','▶ Realms demo'),U.demoRL],[L('▶ Demo de Tidebound','▶ Tidebound demo'),U.demoTB]]},
+     r:L('<b>CRONOMAPA</b> es <b>totalmente gratis</b>. Y nuestros otros dos juegos tienen <b>demo gratis en el navegador</b>, sin registrarte ni descargar nada:<br>• <b>Reinos de Leyenda</b>: los primeros 5 días de partida.<br>• <b>Tidebound</b>: 8 minutos en alta mar.','<b>CRONOMAPA</b> is <b>completely free</b>. And our other two games have a <b>free browser demo</b>, no sign-up and nothing to download:<br>• <b>Realms of Legend</b>: the first 5 in-game days.<br>• <b>Tidebound</b>: 8 minutes at sea.'),
+     b:[[L('▶ Jugar CRONOMAPA','▶ Play CRONOMAPA'),U.playCM],[L('▶ Demo de Reinos','▶ Realms demo'),U.demoRL],[L('▶ Demo de Tidebound','▶ Tidebound demo'),U.demoTB]]},
     {id:'precio',k:['precio','cuesta','cuanto','vale','coste','barato','caro','dolares','euros','price','cost','how much','expensive','cheap'],
-     r:L('Cada juego completo cuesta <b>1,99 $</b> en itch.io. Es un <b>pago único</b>: las actualizaciones futuras están incluidas.','Each full game costs <b>$1.99</b> on itch.io. It\'s a <b>one-time payment</b>: future updates are included.'),
+     r:L('<b>CRONOMAPA</b> es gratis. Reinos de Leyenda y Tidebound cuestan <b>1,99 $</b> cada uno en itch.io. Es un <b>pago único</b>: las actualizaciones futuras están incluidas.','<b>CRONOMAPA</b> is free. Realms of Legend and Tidebound cost <b>$1.99</b> each on itch.io. It\'s a <b>one-time payment</b>: future updates are included.'),
      b:[[L('Comprar Reinos','Buy Realms'),U.itchRL],[L('Comprar Tidebound','Buy Tidebound'),U.itchTB]]},
     {id:'comprar',k:['comprar','compra','adquirir','donde compro','como compro','itch','buy','purchase','get the game','descargar juego completo'],
      r:L('La compra se hace en nuestra página de <b>itch.io</b>. Al pagar, el juego queda en tu cuenta de itch.io (o te llega un enlace por correo si compras sin cuenta) y puedes jugarlo o descargarlo cuando quieras.','You buy it on our <b>itch.io</b> page. After paying, the game is added to your itch.io account (or you get a link by email if you buy without an account) and you can play or download it whenever you want.'),
@@ -36,15 +36,19 @@
     {id:'tb',k:['tidebound','barco','barcos','mar','kraken','leviatan','pirata','piratas','naval','ship','sea','pirate','leviathan'],
      r:L('<b>Tidebound</b> es supervivencia en alta mar: tu barco dispara solo, tú navegas, recoges madera y lo evolucionas a través de 7 épocas, de una canoa a una nave del futuro. Jefes: el Kraken y el Leviatán. Cuesta 1,99 $.','<b>Tidebound</b> is survival on the open sea: your ship fires on its own, you sail, collect wood and evolve it through 7 eras, from a canoe to a ship of the future. Bosses: the Kraken and the Leviathan. It costs $1.99.'),
      b:[[L('Ver el juego','See the game'),U.pTB],[L('▶ Demo gratis','▶ Free demo'),U.demoTB]]},
+    {id:'cm',k:['cronomapa','chronomap','educativo','educativa','educacion','ninos','nino','hijos','hijo','familia','colegio','escuela','aula','profesor','profesora','maestro','historia','geografia','brujula','maquina del tiempo','epocas','kids','children','family','school','teacher','classroom','history','geography','educational','time machine'],
+     r:L('<b>CRONOMAPA</b> es nuestro juego educativo <b>gratis</b> de historia y geografía para niños de 6 a 13 años y familias: viajas por 20 épocas, encuentras cada lugar en el mapa del mundo y reparas la máquina del tiempo de la Dra. Brújula. Sin anuncios ni registro, en español e inglés, y se puede instalar como app.','<b>CRONOMAPA</b> is our <b>free</b> educational history and geography game for kids aged 6 to 13 and families: travel through 20 eras, find each place on the world map and repair Dr. Compass’s time machine. No ads or sign-up, in English and Spanish, and it installs as an app.'),
+     b:[[L('▶ Jugar gratis','▶ Play for free'),U.playCM],[L('Ver el juego','See the game'),U.pCM],[L('📲 Instalar la app','📲 Install the app'),U.instCM]]},
     {id:'cronos',k:['cronos','city','ciudad','proximo juego','nuevo juego','proximamente','next game','upcoming','new game','en desarrollo'],
      r:L('<b>Cronos City</b> es nuestro tercer juego: construyes una ciudad y la haces avanzar a través de las eras. Está en desarrollo, todavía sin fecha ni precio. Te avisaremos en redes y en itch.io.','<b>Cronos City</b> is our third game: you build a city and lead it through the ages. It\'s in development, with no date or price yet. We\'ll announce it on social media and itch.io.'),
      b:[[L('Ver Cronos City','See Cronos City'),U.cronos]]},
     {id:'disp',k:['movil','celular','tablet','ipad','iphone','android','ordenador','pc','mac','portatil','navegador','chrome','safari','firefox','edge','requisitos','instalar','descargar','funciona en','mobile','phone','computer','browser','requirements','install','download','windows','linux'],
-     r:L('Se juegan <b>en el navegador</b>, sin instalar nada: Chrome, Edge, Firefox o Safari actualizados, en ordenador, tablet o móvil. Si compras el juego, también puedes descargarlo desde itch.io.','They run <b>in your browser</b>, nothing to install: up-to-date Chrome, Edge, Firefox or Safari, on desktop, tablet or phone. If you buy a game, you can also download it from itch.io.')},
+     r:L('Se juegan <b>en el navegador</b>, sin instalar nada: Chrome, Edge, Firefox o Safari actualizados, en ordenador, tablet o móvil. Si compras un juego, también puedes descargarlo desde itch.io. <b>CRONOMAPA</b> además se instala gratis como app y funciona sin conexión.','They run <b>in your browser</b>, nothing to install: up-to-date Chrome, Edge, Firefox or Safari, on desktop, tablet or phone. If you buy a game, you can also download it from itch.io. <b>CRONOMAPA</b> also installs for free as an app and works offline.'),
+     b:[[L('📲 Instalar CRONOMAPA','📲 Install CRONOMAPA'),U.instCM]]},
     {id:'idioma',k:['idioma','idiomas','ingles','espanol','castellano','portugues','frances','traduccion','language','languages','english','spanish','portuguese','french'],
-     r:L('<b>Reinos de Leyenda</b>: español, inglés, portugués y francés.<br><b>Tidebound</b>: español e inglés.','<b>Realms of Legend</b>: Spanish, English, Portuguese and French.<br><b>Tidebound</b>: Spanish and English.')},
+     r:L('<b>Reinos de Leyenda</b>: español, inglés, portugués y francés.<br><b>Tidebound</b> y <b>CRONOMAPA</b>: español e inglés.','<b>Realms of Legend</b>: Spanish, English, Portuguese and French.<br><b>Tidebound</b> and <b>CRONOMAPA</b>: Spanish and English.')},
     {id:'ctrl',k:['control','controles','mando','teclado','tactil','raton','gamepad','joystick','xbox','playstation','keyboard','mouse','touch','controller'],
-     r:L('<b>Reinos de Leyenda</b> se juega con ratón o pantalla táctil.<br><b>Tidebound</b> admite teclado (WASD o flechas), mando y pantalla táctil.','<b>Realms of Legend</b> is played with mouse or touch.<br><b>Tidebound</b> supports keyboard (WASD or arrows), gamepad and touch.')},
+     r:L('<b>Reinos de Leyenda</b> se juega con ratón o pantalla táctil.<br><b>Tidebound</b> admite teclado (WASD o flechas), mando y pantalla táctil.<br><b>CRONOMAPA</b> se juega tocando la pantalla o con el ratón.','<b>Realms of Legend</b> is played with mouse or touch.<br><b>Tidebound</b> supports keyboard (WASD or arrows), gamepad and touch.<br><b>CRONOMAPA</b> is played by tapping the screen or with the mouse.')},
     {id:'save',k:['guardar','guardado','partida guardada','progreso','perder la partida','save','saving','progress'],
      r:L('El progreso se <b>guarda automáticamente en tu navegador</b>. Si borras los datos del navegador o cambias de dispositivo, la partida no se conserva.','Progress is <b>saved automatically in your browser</b>. If you clear your browser data or switch devices, the save won\'t carry over.')},
     {id:'ea',k:['terminado','acabado','completo','acceso anticipado','early access','finished','complete','beta'],
@@ -65,7 +69,7 @@
      r:L('Si haces juegos indie, puedes proponer el tuyo <b>gratis</b> en nuestro escaparate de creadores.','If you make indie games, you can submit yours <b>for free</b> to our creator showcase.'),
      b:[[L('Escaparate de creadores','Creator showcase'),U.comunidad]]},
     {id:'estudio',k:['quienes sois','quien eres','estudio','novarise','sobre vosotros','empresa','who are you','about','studio'],
-     r:L('NovaRise Games es un <b>estudio independiente de videojuegos</b> de España. Hemos publicado Reinos de Leyenda y Tidebound, y estamos creando Cronos City.','NovaRise Games is an <b>independent game studio</b> from Spain. We\'ve released Realms of Legend and Tidebound, and we\'re building Cronos City.')},
+     r:L('NovaRise Games es un <b>estudio independiente de videojuegos</b> de España. Hemos publicado Reinos de Leyenda, Tidebound y el juego educativo gratuito CRONOMAPA, y estamos creando Cronos City.','NovaRise Games is an <b>independent game studio</b> from Spain. We\'ve released Realms of Legend, Tidebound and the free educational game CRONOMAPA, and we\'re building Cronos City.')},
     {id:'privacidad',k:['cookies','privacidad','datos personales','privacy','tracking'],
      r:L('La web <b>no usa cookies</b>. Este asistente funciona dentro de tu navegador y no guarda ni envía lo que escribes.','This site uses <b>no cookies</b>. This assistant runs inside your browser and doesn\'t store or send what you type.'),
      b:[[L('Política de privacidad','Privacy policy'),U.privacidad]]},
@@ -76,8 +80,8 @@
      r:L('¡A ti! Si quieres, prueba una demo gratis. ¡Que disfrutes! 🎮','You\'re welcome! Feel free to try a free demo. Have fun! 🎮')}
   ];
   const CHIPS=L(
-    [['¿Cómo juego gratis?','demo'],['¿Cuánto cuesta?','precio'],['¿Cómo compro?','comprar'],['¿Funciona en el móvil?','disp'],['Idiomas','idioma'],['Contactar','contacto']],
-    [['How do I play for free?','demo'],['How much is it?','precio'],['How do I buy?','comprar'],['Does it work on mobile?','disp'],['Languages','idioma'],['Contact','contacto']]);
+    [['🗺️ CRONOMAPA (gratis)','cm'],['¿Cómo juego gratis?','demo'],['¿Cuánto cuesta?','precio'],['¿Cómo compro?','comprar'],['¿Funciona en el móvil?','disp'],['Idiomas','idioma'],['Contactar','contacto']],
+    [['🗺️ CRONOMAPA (free)','cm'],['How do I play for free?','demo'],['How much is it?','precio'],['How do I buy?','comprar'],['Does it work on mobile?','disp'],['Languages','idioma'],['Contact','contacto']]);
   const norm=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9ñ\s]/g,' ').replace(/\s+/g,' ').trim();
   function lev(a,b){if(Math.abs(a.length-b.length)>1)return 9;const d=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){let p=d[0];d[0]=i;for(let j=1;j<=b.length;j++){const t=d[j];d[j]=Math.min(d[j]+1,d[j-1]+1,p+(a[i-1]===b[j-1]?0:1));p=t}}return d[b.length]}
   function match(q){

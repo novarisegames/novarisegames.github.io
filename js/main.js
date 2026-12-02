@@ -52,8 +52,8 @@ grid.addEventListener('click',e=>{
 const car=document.getElementById('carousel');
 if(car && (window.CARRUSEL||[]).length){
   const CR=window.CARRUSEL, TX=LANG==='en'
-    ? {see:'View game',demo:'Free demo',buy:'Buy',prev:'Previous game',next:'Next game',go:'Go to',open:'Open the page for'}
-    : {see:'Ver juego',demo:'Demo gratis',buy:'Comprar',prev:'Juego anterior',next:'Juego siguiente',go:'Ir a',open:'Abrir la página de'};
+    ? {see:'View game',demo:'Free demo',free:'Play free',buy:'Buy',prev:'Previous game',next:'Next game',go:'Go to',open:'Open the page for'}
+    : {see:'Ver juego',demo:'Demo gratis',free:'Jugar gratis',buy:'Comprar',prev:'Juego anterior',next:'Juego siguiente',go:'Ir a',open:'Abrir la página de'};
   const play='<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg>';
   const track=car.querySelector('.car-track'), dots=car.querySelector('.car-dots');
   track.innerHTML=CR.map((g,k)=>{
@@ -69,8 +69,8 @@ if(car && (window.CARRUSEL||[]).length){
         <div class="car-tags"><span class="status ${cls}">${lbl}</span>${(tr(g,'tags')||[]).map(t=>`<span class="chip">${t}</span>`).join('')}</div>
         <div class="car-buy"><span class="car-price">${tr(g,'precio')||''}</span>
           <a class="btn btn-gold btn-sm" href="${pg}">${TX.see} →</a>
-          <a class="btn btn-ghost btn-sm" href="${BASE+g.demo}">${play} ${TX.demo}</a>
-          <a class="car-link" href="${g.compra}" target="_blank" rel="noopener">${TX.buy} · ${tr(g,'precio')||''}</a></div>
+          <a class="btn btn-ghost btn-sm" href="${BASE+g.demo}">${play} ${g.gratis?TX.free:TX.demo}</a>
+          ${g.compra?`<a class="car-link" href="${g.compra}" target="_blank" rel="noopener">${TX.buy} · ${tr(g,'precio')||''}</a>`:(g.extra?`<a class="car-link" href="${tr(g.extra,'url')}">${tr(g.extra,'texto')}</a>`:'')}</div>
       </div></article>`;
   }).join('');
   dots.innerHTML=CR.map((g,k)=>`<button type="button" class="${k?'':'on'}" aria-label="${TX.go} ${tr(g,'titulo')}"></button>`).join('');
@@ -264,8 +264,9 @@ document.addEventListener('click',e=>{
   else if(h.includes('itch.io/tidebound')) ev='compra-tidebound';
   else if(/(^|\/)tidebound\/demo\/?$/.test(h)) ev='demo-tidebound';
   else if(/(^|\/)demo\/?$/.test(h)) ev='demo-reinos-de-leyenda';
+  else if(/cronomapa\/jugar\/?$/.test(h)) ev='jugar-cronomapa';
   else if(h.includes('presskit.zip')) ev='descarga-presskit';
-  else if(h.includes('facebook.com/1497432843450057')) ev='red-facebook';
+  else if(h.includes('facebook.com/novarisegames')||h.includes('facebook.com/1497432843450057')) ev='red-facebook';
   else if(h.includes('instagram.com/novarise_games')) ev='red-instagram';
   else if(h.includes('tiktok.com/@novarise_games')) ev='red-tiktok';
   if(ev) try{ window.goatcounter.count({path:ev,title:ev+' ('+LANG+')',event:true}); }catch(_){}
@@ -276,4 +277,11 @@ document.addEventListener('click',e=>{
   const esImagen = t => t && (t.tagName==='IMG' || t.closest('.hero-card,.car-main,.car-th,.game-cta,.hero-tile,.map-tile,.era,.boss,.shot-main,.lightbox figure,.banner,.proj .art,.cr-hero,.thumb,.dd-item'));
   document.addEventListener('contextmenu', e => { if(esImagen(e.target)) e.preventDefault(); });
   document.addEventListener('dragstart', e => { if(e.target.tagName==='IMG') e.preventDefault(); });
+})();
+
+// Capturas de CRONOMAPA: se abren en el visor
+(function(){
+  const sh=[...document.querySelectorAll('.cm-shot')]; if(!sh.length) return;
+  const list=sh.map(b=>({src:b.dataset.big,title:b.dataset.t}));
+  sh.forEach((b,k)=>b.addEventListener('click',()=>openLb(list,k,true)));
 })();

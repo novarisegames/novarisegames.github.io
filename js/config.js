@@ -13,6 +13,10 @@ window.TIENDA = {
 /* Diario de desarrollo (sección «Novedades»). La más reciente, arriba.
    fecha: "AAAA-MM-DD" (opcional) · etiqueta: texto corto, p. ej. "v0.4" o "Demo" */
 window.NOVEDADES = [
+  { fecha:"2026-12-02", etiqueta:"Nuevo juego", etiqueta_en:"New game",
+    titulo:"¡Llega CRONOMAPA, nuestro primer juego gratis!", titulo_en:"CRONOMAPA is here, our first free game!",
+    texto:"Un juego educativo de historia y geografía para toda la familia: viaja por 20 épocas, de los dinosaurios a la Luna, encuentra cada lugar en el mapa del mundo y repara la máquina del tiempo de la Dra. Brújula. Gratis, sin anuncios, en español e inglés, y se instala como una app en el móvil, la tablet o el ordenador.",
+    texto_en:"An educational history and geography game for the whole family: travel through 20 eras, from the dinosaurs to the Moon, find each place on the world map and repair Dr. Compass’s time machine. Free, no ads, in English and Spanish, and it installs as an app on your phone, tablet or computer." },
   { fecha:"2026-11-22", etiqueta:"Anuncio", etiqueta_en:"Announcement",
     titulo:"Presentamos Cronos City, nuestro próximo juego", titulo_en:"Introducing Cronos City, our next game",
     texto:"Ya estamos trabajando en nuestro tercer juego: construye tu ciudad, vive la vida de sus habitantes y conquista ciudades rivales a través de 10 eras, de la Prehistoria al futuro. Todavía no tiene fecha: síguenos en itch.io para enterarte primero.",
@@ -44,6 +48,14 @@ window.NOVEDADES = [
    enlaces: enlaces de texto (Descubrir, Demo…). boton: botón principal al pie de la tarjeta.
    Cada uno: {texto, texto_en, url}; añade ancla:true para "#seccion" o interno:true para rutas de la web. */
 window.PROYECTOS = [
+  { titulo:"CRONOMAPA", titulo_en:"CRONOMAPA",
+    texto:"Juego educativo y gratuito de historia y geografía: viaja por 20 épocas, encuentra cada lugar en el mapa y repara la máquina del tiempo. Sin anuncios y se instala como app.",
+    texto_en:"A free educational history and geography game: travel through 20 eras, find each place on the map and repair the time machine. No ads, and it installs as an app.",
+    status:"live", chips:["Educativo","Familias","Gratis"], chips_en:["Educational","Families","Free"],
+    imagen:"assets/img/cronomapa/portada-es.webp", imagen_en:"assets/img/cronomapa/portada-en.webp",
+    enlaces:[ {texto:"Descubrir", texto_en:"Discover", url:"cronomapa/", url_en:"cronomapa/", pagina:true},
+              {texto:"Instalar la app", texto_en:"Install the app", url:"cronomapa/#instalar", url_en:"cronomapa/#instalar", pagina:true} ],
+    boton:{texto:"Jugar gratis", texto_en:"Play for free", url:"cronomapa/jugar/", interno:true} },
   { titulo:"Reinos de Leyenda", titulo_en:"Realms of Legend",
     texto:"Estrategia fantástica por turnos. Ya jugable en acceso anticipado por 1,99&nbsp;$, y sigue creciendo.",
     texto_en:"Turn-based fantasy strategy. Playable now in early access for $1.99, and still growing.",
@@ -168,6 +180,19 @@ window.CAPTURAS = [
 // Carrusel de destacados de la portada (estilo Steam). Cada juego enlaza a su página propia.
 // "capturas": img = miniatura, grande = imagen que se muestra al pasar el ratón.
 window.CARRUSEL = [
+  { titulo:"CRONOMAPA", titulo_en:"CRONOMAPA", fuente:"", color:"#ffd24a",
+    pagina:"cronomapa/", pagina_en:"cronomapa/",
+    portada:"assets/img/cronomapa/portada-es.webp", portada_en:"assets/img/cronomapa/portada-en.webp",
+    texto:"Juego educativo de historia y geografía para toda la familia. Viaja por 20 épocas, encuentra el lugar en el mapa del mundo y repara la máquina del tiempo de la Dra. Brújula.",
+    texto_en:"An educational history and geography game for the whole family. Travel through 20 eras, find the place on the world map and repair Dr. Compass’s time machine.",
+    status:"live", tags:["Educativo","Historia","Geografía","Gratis"], tags_en:["Educational","History","Geography","Free"],
+    precio:"Gratis", precio_en:"Free", gratis:true,
+    demo:"cronomapa/jugar/", extra:{texto:"📲 Instalar la app", texto_en:"📲 Install the app", url:"cronomapa/#instalar", url_en:"cronomapa/#instalar"},
+    capturas:[
+      {img:"assets/img/cronomapa/cap-mapa-es.webp", grande:"assets/img/cronomapa/cap-mapa-es-grande.webp"},
+      {img:"assets/img/cronomapa/cap-preguntas-es.webp", grande:"assets/img/cronomapa/cap-preguntas-es-grande.webp"},
+      {img:"assets/img/cronomapa/cap-pasaporte-es.webp", grande:"assets/img/cronomapa/cap-pasaporte-es-grande.webp"},
+      {img:"assets/img/cronomapa/cap-portada-es.webp", grande:"assets/img/cronomapa/portada-grande-es.webp"} ] },
   { titulo:"Reinos de Leyenda", titulo_en:"Realms of Legend", fuente:"cinzel", color:"#ffd98a",
     pagina:"reinos-de-leyenda/", pagina_en:"realms-of-legend/",
     portada:"assets/img/portada/portada-es.webp", portada_en:"assets/img/portada/portada-en.webp",
