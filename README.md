@@ -175,6 +175,12 @@ Para usar un dominio propio (por ejemplo `novarisegames.com`), añádelo en **Se
 - [x] Sección de novedades
 - [ ] Dominio propio
 
+## Juegos educativos
+
+Sección en `juegos-educativos/` (ES) y `en/educational-games/` (EN), más una banda en la portada (marcador `<!-- EDU:start -->`).
+Se genera con `build_educativos.py` (ejecutar después de `build_juegos.py` y `build_cronomapa.py`).
+Para añadir un juego: nueva entrada en la lista `EDU`; cuando no haya más juegos en camino, `SHOW_SOON = False`.
+
 ## CRONOMAPA
 
 Guía didáctica en PDF: `cronomapa/guia-docente.pdf` (fuente HTML en /home/claude/cm/guia/guia-es.html, se renderiza con Playwright). (juego educativo gratis)

@@ -13,6 +13,10 @@ window.TIENDA = {
 /* Diario de desarrollo (sección «Novedades»). La más reciente, arriba.
    fecha: "AAAA-MM-DD" (opcional) · etiqueta: texto corto, p. ej. "v0.4" o "Demo" */
 window.NOVEDADES = [
+  { fecha:"2026-12-03", etiqueta:"Nueva sección", etiqueta_en:"New section",
+    titulo:"Abrimos la sección de juegos educativos", titulo_en:"Our new educational games section",
+    texto:"Reunimos en un solo lugar nuestros juegos para aprender jugando, para niños de 6 a 12 años: gratis, sin anuncios y con guía didáctica para clase y casa. CRONOMAPA es el primero y ya estamos preparando el siguiente. <a href=\"juegos-educativos/\">Ver la sección</a>.",
+    texto_en:"All our games for learning by playing, for kids aged 6 to 12, now in one place: free, no ads, and with a teaching guide for class and home. CRONOMAPA is the first, and the next one is on its way. <a href=\"educational-games/\">See the section</a>." },
   { fecha:"2026-12-02", etiqueta:"Nuevo juego", etiqueta_en:"New game",
     titulo:"¡Llega CRONOMAPA, nuestro primer juego gratis!", titulo_en:"CRONOMAPA is here, our first free game!",
     texto:"Un juego educativo de historia y geografía para niños de 6 a 12 años, totalmente gratis en la web: viaja por 20 épocas, de los dinosaurios a la Luna, encuentra cada lugar en el mapa del mundo y repara la máquina del tiempo de la Dra. Brújula. Gratis, sin anuncios, en español e inglés, y se instala como una app en el móvil, la tablet o el ordenador.",

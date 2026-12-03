@@ -632,3 +632,56 @@ footer{border-top:1px solid var(--line);padding:60px 0 40px;margin-top:40px}
 .cm-doc p{margin:0;opacity:.85;max-width:60ch}
 .cm-doc .btn{flex:none}
 @media(max-width:700px){.cm-doc{flex-direction:column;align-items:flex-start}}
+/* ===== Sección Juegos educativos ===== */
+.edu,.edu-band{background:linear-gradient(180deg,var(--bg),#0f1a3d 16%,#122a3f 70%,var(--bg))}
+.edu .eyebrow,.edu-band .eyebrow{color:#ffd24a}
+.edu-hero{position:relative;overflow:hidden;margin-top:18px;padding:64px 0 40px}
+.edu-hero::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 80% 40%,rgba(255,210,74,.16),transparent 55%),radial-gradient(ellipse at 15% 80%,rgba(56,214,255,.14),transparent 50%)}
+.edu-hero-in{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:center}
+.edu-h1{font-family:'Sora',sans-serif;font-weight:800;font-size:clamp(2.5rem,5.4vw,4.2rem);line-height:1.05;margin:.7rem 0 .4rem;background:linear-gradient(180deg,#fff6c4 0%,#ffcf3a 55%,#e08a00 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.edu-tag{color:#bfe9ff;font-weight:600;margin-bottom:1rem}
+.edu-hero .lead{color:#d9e4f5;margin-bottom:1.6rem}
+.edu-hero .btns{display:flex;flex-wrap:wrap;gap:.8rem}
+.edu-hero-art{position:relative;height:340px}
+.edu-stack{position:absolute;border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.55)}
+.edu-stack.s1{left:0;top:20px;width:78%;border:2px solid rgba(255,255,255,.25);transform:rotate(-2deg)}
+.edu-stack.s1 img{width:100%;height:auto;display:block}
+.edu-stack.s2{right:0;top:0;width:58%;aspect-ratio:630/500;border:2px dashed rgba(255,210,74,.55);background:linear-gradient(135deg,#1c2a55,#142040);transform:rotate(5deg);display:grid;place-items:center}
+.edu-stack.s2 span{font:800 4.5rem 'Sora',sans-serif;color:rgba(255,210,74,.6)}
+.edu .feat,.edu-band .feat{background:linear-gradient(180deg,#17204a,#111836);border-color:#2a3a6e}
+.edu .feat:hover{border-color:#ffd24a}
+.edu .feat .ic{background:rgba(255,210,74,.12);color:#ffd24a}
+.edu .feat h4{font-family:'Sora',sans-serif;color:#fff3cf}
+.edu .feat p{color:#c3cbe6}
+.edu-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,460px),1fr));gap:22px}
+.edu-card{display:grid;grid-template-columns:1fr;background:linear-gradient(180deg,#17204a,#111836);border:1px solid #2a3a6e;border-radius:20px;overflow:hidden;transition:transform .3s,border-color .3s}
+.edu-card:hover{transform:translateY(-4px);border-color:#ffd24a}
+.edu-img{display:block;aspect-ratio:630/400;overflow:hidden;background:#0e1530}
+.edu-img img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.edu-card:hover .edu-img img{transform:scale(1.04)}
+.edu-body{padding:22px 24px 24px}
+.edu-body h3{font:800 1.5rem 'Sora',sans-serif;color:#fff3cf;letter-spacing:.02em}
+.edu-sub{color:#bfe9ff;font-weight:600;font-size:.92rem;margin:.1rem 0 .7rem}
+.edu-body>p{color:#c3cbe6;font-size:.95rem}
+.edu-tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:.8rem}
+.edu-tags span{font-size:.72rem;font-weight:700;letter-spacing:.04em;padding:.28rem .7rem;border-radius:999px;background:rgba(56,214,255,.1);color:#9fe3ff;border:1px solid rgba(56,214,255,.3)}
+.edu-tags span:first-child{background:rgba(255,210,74,.15);color:#ffd24a;border-color:rgba(255,210,74,.45)}
+.edu-meta{list-style:none;display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;padding:0;margin:.9rem 0 0;font-size:.84rem;color:#dfe6ff}
+.edu-meta li::before{content:"✓ ";color:#ffd24a;font-weight:700}
+.edu-btns{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.2rem}
+.edu-soon{border-style:dashed;border-color:rgba(255,210,74,.45);background:linear-gradient(180deg,#141c40,#0f1530)}
+.edu-soon .edu-img{display:grid;place-items:center;background:repeating-linear-gradient(135deg,#131b3d 0 18px,#162046 18px 36px)}
+.edu-soon .edu-img span{font:800 5rem 'Sora',sans-serif;color:rgba(255,210,74,.55)}
+.edu-card.compact .edu-body>p:not(.edu-sub){display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.edu-doc{margin-top:4rem;padding:2rem 2.2rem;border-radius:20px;background:linear-gradient(135deg,rgba(242,193,78,.12),rgba(42,157,143,.12));border:1px solid rgba(242,193,78,.35)}
+.edu-doc h3{font-size:1.5rem;margin:.3rem 0 .5rem}
+.edu-doc p{color:#d4dbef;max-width:70ch}
+.edu-guides{list-style:none;padding:0;margin:1rem 0;display:flex;flex-wrap:wrap;gap:.6rem}
+.edu-guides a{display:inline-block;padding:.55rem 1rem;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);font-weight:600;font-size:.9rem}
+.edu-guides a:hover{border-color:#ffd24a;color:#ffd24a}
+.edu-mail{font-size:.92rem}
+.edu-mail a{color:#ffd24a;text-decoration:underline}
+.edu-band{padding:30px 0 70px}
+.edu-band-more{text-align:center;margin-top:2rem}
+@media (max-width:900px){.edu-hero-in{grid-template-columns:1fr}.edu-hero-art{height:260px;max-width:460px}}
+@media (max-width:560px){.edu-hero{padding:40px 0 20px}.edu-hero-art{height:200px}.edu-body{padding:18px}.edu-doc{padding:1.5rem 1.2rem}}
