@@ -112,6 +112,9 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-  <url><loc>https://novarisegames.github.io/juegos-educativos/</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://novarisegames.github.io/en/educational-games/</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://novarisegames.github.io/juegos-educativos/</loc><lastmod>2026-12-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://novarisegames.github.io/en/educational-games/</loc><lastmod>2026-12-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://novarisegames.github.io/planeta-nova/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://novarisegames.github.io/en/planeta-nova/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://novarisegames.github.io/planeta-nova/jugar/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>

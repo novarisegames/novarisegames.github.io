@@ -181,6 +181,12 @@ Sección en `juegos-educativos/` (ES) y `en/educational-games/` (EN), más una b
 Se genera con `build_educativos.py` (ejecutar después de `build_juegos.py` y `build_cronomapa.py`).
 Para añadir un juego: nueva entrada en la lista `EDU`; cuando no haya más juegos en camino, `SHOW_SOON = False`.
 
+## Planeta Nova
+
+Juego en `planeta-nova/jugar/` (copia del kit web del autor, con las direcciones cambiadas a este dominio) y página en `planeta-nova/` y `en/planeta-nova/`, generada con `build_planeta.py`.
+El panel docente (`docente.html`) usa Supabase: añade `https://novarisegames.github.io/planeta-nova/jugar/docente.html` en Authentication › URL Configuration › Redirect URLs.
+Orden de construcción: `build_juegos.py` → `build_cronomapa.py` → `build_planeta.py` → `build_educativos.py`.
+
 ## CRONOMAPA
 
 Guía didáctica en PDF: `cronomapa/guia-docente.pdf` (fuente HTML en /home/claude/cm/guia/guia-es.html, se renderiza con Playwright). (juego educativo gratis)

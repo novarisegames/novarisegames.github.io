@@ -13,6 +13,10 @@ window.TIENDA = {
 /* Diario de desarrollo (sección «Novedades»). La más reciente, arriba.
    fecha: "AAAA-MM-DD" (opcional) · etiqueta: texto corto, p. ej. "v0.4" o "Demo" */
 window.NOVEDADES = [
+  { fecha:"2026-12-05", etiqueta:"Nuevo juego", etiqueta_en:"New game",
+    titulo:"¡Llega Planeta Nova: mates y código con Nova!", titulo_en:"Planeta Nova is here: math and code with Nova!",
+    texto:"Nuestro segundo juego educativo gratis para niños de 6 a 12 años: retos de matemáticas que se adaptan a cada niño, 24 niveles de programación por bloques y un Laboratorio de IA para reparar la nave de Nova. Con panel docente gratuito, sin anuncios y sin registro para jugar. <a href=\"planeta-nova/\">Descúbrelo</a>.",
+    texto_en:"Our second free educational game for kids aged 6 to 12: math challenges that adapt to each child, 24 block-coding levels and an AI Lab to repair Nova’s ship. With a free teacher dashboard, no ads and no sign-up to play. <a href=\"planeta-nova/\">Discover it</a>." },
   { fecha:"2026-12-03", etiqueta:"Nueva sección", etiqueta_en:"New section",
     titulo:"Abrimos la sección de juegos educativos", titulo_en:"Our new educational games section",
     texto:"Reunimos en un solo lugar nuestros juegos para aprender jugando, para niños de 6 a 12 años: gratis, sin anuncios y con guía didáctica para clase y casa. CRONOMAPA es el primero y ya estamos preparando el siguiente. <a href=\"juegos-educativos/\">Ver la sección</a>.",
@@ -52,6 +56,14 @@ window.NOVEDADES = [
    enlaces: enlaces de texto (Descubrir, Demo…). boton: botón principal al pie de la tarjeta.
    Cada uno: {texto, texto_en, url}; añade ancla:true para "#seccion" o interno:true para rutas de la web. */
 window.PROYECTOS = [
+  { titulo:"Planeta Nova", titulo_en:"Planeta Nova",
+    texto:"Juego educativo y gratuito de matemáticas y programación para niños de 6 a 12 años: retos que se adaptan a cada niño, 24 niveles de código por bloques, Laboratorio de IA y panel docente gratis.",
+    texto_en:"A free educational math and coding game for kids aged 6 to 12: challenges that adapt to each child, 24 block-coding levels, an AI Lab and a free teacher dashboard.",
+    status:"live", chips:["Gratis","Educativo","6-12 años"], chips_en:["Free","Educational","Ages 6-12"],
+    imagen:"assets/img/planeta-nova/portada-es.webp", imagen_en:"assets/img/planeta-nova/portada-en.webp",
+    enlaces:[ {texto:"Descubrir", texto_en:"Discover", url:"planeta-nova/", url_en:"planeta-nova/", pagina:true},
+              {texto:"Panel docente", texto_en:"Teacher dashboard", url:"planeta-nova/jugar/docente.html", url_en:"planeta-nova/jugar/docente.html", interno:true} ],
+    boton:{texto:"Jugar gratis", texto_en:"Play for free", url:"planeta-nova/jugar/", interno:true} },
   { titulo:"CRONOMAPA", titulo_en:"CRONOMAPA",
     texto:"Juego educativo y gratuito de historia y geografía para niños de 6 a 12 años: viaja por 20 épocas, encuentra cada lugar en el mapa y repara la máquina del tiempo. Sin anuncios y se instala como app.",
     texto_en:"A free educational history and geography game for kids aged 6 to 12: travel through 20 eras, find each place on the map and repair the time machine. No ads, and it installs as an app.",
@@ -184,6 +196,19 @@ window.CAPTURAS = [
 // Carrusel de destacados de la portada (estilo Steam). Cada juego enlaza a su página propia.
 // "capturas": img = miniatura, grande = imagen que se muestra al pasar el ratón.
 window.CARRUSEL = [
+  { titulo:"Planeta Nova", titulo_en:"Planeta Nova", fuente:"", color:"#ffd23a",
+    pagina:"planeta-nova/", pagina_en:"planeta-nova/",
+    portada:"assets/img/planeta-nova/portada-es.webp", portada_en:"assets/img/planeta-nova/portada-en.webp",
+    texto:"Juego educativo gratis de matemáticas y programación para niños de 6 a 12 años. Repara la nave de Nova con retos de mates adaptativos, programación por bloques y un Laboratorio de IA.",
+    texto_en:"A free educational math and coding game for kids aged 6 to 12. Repair Nova’s ship with adaptive math challenges, block coding and an AI Lab.",
+    status:"live", tags:["Gratis","Educativo","Niños 6-12","Mates y programación"], tags_en:["Free","Educational","Kids 6-12","Math & coding"],
+    precio:"Gratis", precio_en:"Free", gratis:true,
+    demo:"planeta-nova/jugar/", extra:{texto:"📊 Panel docente", texto_en:"📊 Teacher dashboard", url:"planeta-nova/#docentes", url_en:"planeta-nova/#docentes"},
+    capturas:[
+      {img:"assets/img/planeta-nova/cap-numeros-es.webp", grande:"assets/img/planeta-nova/cap-numeros-es-grande.webp"},
+      {img:"assets/img/planeta-nova/cap-codigo-es.webp", grande:"assets/img/planeta-nova/cap-codigo-es-grande.webp"},
+      {img:"assets/img/planeta-nova/cap-aventura-es.webp", grande:"assets/img/planeta-nova/cap-aventura-es-grande.webp"},
+      {img:"assets/img/planeta-nova/cap-portada-es.webp", grande:"assets/img/planeta-nova/portada-grande-es.webp"} ] },
   { titulo:"CRONOMAPA", titulo_en:"CRONOMAPA", fuente:"", color:"#ffd24a",
     pagina:"cronomapa/", pagina_en:"cronomapa/",
     portada:"assets/img/cronomapa/portada-es.webp", portada_en:"assets/img/cronomapa/portada-en.webp",
