@@ -13,6 +13,10 @@ window.TIENDA = {
 /* Diario de desarrollo (sección «Novedades»). La más reciente, arriba.
    fecha: "AAAA-MM-DD" (opcional) · etiqueta: texto corto, p. ej. "v0.4" o "Demo" */
 window.NOVEDADES = [
+  { fecha:"2026-12-06", etiqueta:"Actualización", etiqueta_en:"Update",
+    titulo:"Planeta Nova crece: llega el Planeta Enigma", titulo_en:"Planeta Nova grows: Planet Enigma arrives",
+    texto:"Nuevo planeta de lógica con series, balanzas, sudokus, «¿quién es quién?» y la torre de Hanói; 30 niveles de código con 5 jefes; duelos, 10 mascotas que evolucionan y eventos semanales. Y en el panel docente: tareas con fecha límite, informe semanal para familias y duelo de clase en el proyector. <a href=\"planeta-nova/\">Ver Planeta Nova</a>.",
+    texto_en:"A new logic planet with series, balances, sudokus, guess who and the Tower of Hanoi; 30 coding levels with 5 bosses; duels, 10 evolving pets and weekly events. And in the teacher dashboard: assignments with due dates, a weekly report for families and a class duel on the projector. <a href=\"planeta-nova/\">See Planeta Nova</a>." },
   { fecha:"2026-12-05", etiqueta:"Nuevo juego", etiqueta_en:"New game",
     titulo:"¡Llega Planeta Nova: mates y código con Nova!", titulo_en:"Planeta Nova is here: math and code with Nova!",
     texto:"Nuestro segundo juego educativo gratis para niños de 6 a 12 años: retos de matemáticas que se adaptan a cada niño, 24 niveles de programación por bloques y un Laboratorio de IA para reparar la nave de Nova. Con panel docente gratuito, sin anuncios y sin registro para jugar. <a href=\"planeta-nova/\">Descúbrelo</a>.",
@@ -57,8 +61,8 @@ window.NOVEDADES = [
    Cada uno: {texto, texto_en, url}; añade ancla:true para "#seccion" o interno:true para rutas de la web. */
 window.PROYECTOS = [
   { titulo:"Planeta Nova", titulo_en:"Planeta Nova",
-    texto:"Juego educativo y gratuito de matemáticas y programación para niños de 6 a 12 años: retos que se adaptan a cada niño, 24 niveles de código por bloques, Laboratorio de IA y panel docente gratis.",
-    texto_en:"A free educational math and coding game for kids aged 6 to 12: challenges that adapt to each child, 24 block-coding levels, an AI Lab and a free teacher dashboard.",
+    texto:"Juego educativo y gratuito de matemáticas, programación y lógica para niños de 6 a 12 años: retos que se adaptan a cada niño, 30 niveles de código por bloques, el Planeta Enigma de lógica y panel docente gratis.",
+    texto_en:"A free educational math, coding and logic game for kids aged 6 to 12: challenges that adapt to each child, 30 block-coding levels, the Planet Enigma logic puzzles and a free teacher dashboard.",
     status:"live", chips:["Gratis","Educativo","6-12 años"], chips_en:["Free","Educational","Ages 6-12"],
     imagen:"assets/img/planeta-nova/portada-es.webp", imagen_en:"assets/img/planeta-nova/portada-en.webp",
     enlaces:[ {texto:"Descubrir", texto_en:"Discover", url:"planeta-nova/", url_en:"planeta-nova/", pagina:true},
@@ -199,15 +203,15 @@ window.CARRUSEL = [
   { titulo:"Planeta Nova", titulo_en:"Planeta Nova", fuente:"", color:"#ffd23a",
     pagina:"planeta-nova/", pagina_en:"planeta-nova/",
     portada:"assets/img/planeta-nova/portada-es.webp", portada_en:"assets/img/planeta-nova/portada-en.webp",
-    texto:"Juego educativo gratis de matemáticas y programación para niños de 6 a 12 años. Repara la nave de Nova con retos de mates adaptativos, programación por bloques y un Laboratorio de IA.",
-    texto_en:"A free educational math and coding game for kids aged 6 to 12. Repair Nova’s ship with adaptive math challenges, block coding and an AI Lab.",
+    texto:"Juego educativo gratis de matemáticas y programación para niños de 6 a 12 años. Repara la nave de Nova con retos de mates adaptativos, programación por bloques y los enigmas de lógica del Planeta Enigma.",
+    texto_en:"A free educational math and coding game for kids aged 6 to 12. Repair Nova’s ship with adaptive math challenges, block coding and the logic puzzles of Planet Enigma.",
     status:"live", tags:["Gratis","Educativo","Niños 6-12","Mates y programación"], tags_en:["Free","Educational","Kids 6-12","Math & coding"],
     precio:"Gratis", precio_en:"Free", gratis:true,
     demo:"planeta-nova/jugar/", extra:{texto:"📊 Panel docente", texto_en:"📊 Teacher dashboard", url:"planeta-nova/#docentes", url_en:"planeta-nova/#docentes"},
     capturas:[
       {img:"assets/img/planeta-nova/cap-numeros-es.webp", grande:"assets/img/planeta-nova/cap-numeros-es-grande.webp"},
       {img:"assets/img/planeta-nova/cap-codigo-es.webp", grande:"assets/img/planeta-nova/cap-codigo-es-grande.webp"},
-      {img:"assets/img/planeta-nova/cap-aventura-es.webp", grande:"assets/img/planeta-nova/cap-aventura-es-grande.webp"},
+      {img:"assets/img/planeta-nova/cap-enigma-es.webp", grande:"assets/img/planeta-nova/cap-enigma-es-grande.webp"},
       {img:"assets/img/planeta-nova/cap-portada-es.webp", grande:"assets/img/planeta-nova/portada-grande-es.webp"} ] },
   { titulo:"CRONOMAPA", titulo_en:"CRONOMAPA", fuente:"", color:"#ffd24a",
     pagina:"cronomapa/", pagina_en:"cronomapa/",

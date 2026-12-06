@@ -699,3 +699,6 @@ footer{border-top:1px solid var(--line);padding:60px 0 40px;margin-top:40px}
 .edu-stack.s2 img{width:100%;height:100%;object-fit:cover;display:block}
 .edu-stack.s2:has(img){border:2px solid rgba(255,255,255,.25)}
 .edu-covers .hero-card .badge{top:auto;bottom:12px;right:14px}
+.pn-learn>div:first-child{grid-column:1/-1}
+.pn-learn>div:first-child .cm-eras{grid-template-columns:repeat(4,1fr)}
+@media (max-width:800px){.pn-learn>div:first-child .cm-eras{grid-template-columns:repeat(2,1fr)}}
