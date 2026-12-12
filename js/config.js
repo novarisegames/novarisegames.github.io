@@ -13,6 +13,10 @@ window.TIENDA = {
 /* Diario de desarrollo (sección «Novedades»). La más reciente, arriba.
    fecha: "AAAA-MM-DD" (opcional) · etiqueta: texto corto, p. ej. "v0.4" o "Demo" */
 window.NOVEDADES = [
+  { fecha:"2026-12-12", etiqueta:"Nuevo juego", etiqueta_en:"New game",
+    titulo:"¡Llega Nova Imperium, estrategia espacial multijugador!", titulo_en:"Nova Imperium is here: multiplayer space strategy!",
+    texto:"Abrimos la alpha de nuestro juego más ambicioso: un universo persistente y gratis en el navegador donde cuatro razas se disputan cinco galaxias. Desarrolla tu planeta, investiga, construye flotas, explora con expediciones y forma alianzas con otros jugadores. <a href=\"nova-imperium/\">Descúbrelo</a>.",
+    texto_en:"We're opening the alpha of our most ambitious game: a free, persistent universe in your browser where four races fight over five galaxies. Develop your planet, research, build fleets, explore with expeditions and form alliances with other players. <a href=\"nova-imperium/\">Discover it</a>." },
   { fecha:"2026-12-06", etiqueta:"Actualización", etiqueta_en:"Update",
     titulo:"Planeta Nova crece: llega el Planeta Enigma", titulo_en:"Planeta Nova grows: Planet Enigma arrives",
     texto:"Nuevo planeta de lógica con series, balanzas, sudokus, «¿quién es quién?» y la torre de Hanói; 30 niveles de código con 5 jefes; duelos, 10 mascotas que evolucionan y eventos semanales. Y en el panel docente: tareas con fecha límite, informe semanal para familias y duelo de clase en el proyector. <a href=\"planeta-nova/\">Ver Planeta Nova</a>.",
@@ -60,6 +64,14 @@ window.NOVEDADES = [
    enlaces: enlaces de texto (Descubrir, Demo…). boton: botón principal al pie de la tarjeta.
    Cada uno: {texto, texto_en, url}; añade ancla:true para "#seccion" o interno:true para rutas de la web. */
 window.PROYECTOS = [
+  { titulo:"Nova Imperium", titulo_en:"Nova Imperium",
+    texto:"Estrategia espacial multijugador y gratis en el navegador: elige entre cuatro razas, desarrolla tu planeta, construye flotas y conquista cinco galaxias con tus aliados. Alpha abierta.",
+    texto_en:"Free multiplayer space strategy in your browser: choose one of four races, develop your planet, build fleets and conquer five galaxies with your allies. Open alpha.",
+    status:"early", chips:["Gratis","Estrategia espacial","Multijugador"], chips_en:["Free","Space strategy","Multiplayer"],
+    imagen:"assets/img/nova-imperium/portada-es.webp", imagen_en:"assets/img/nova-imperium/portada-en.webp",
+    enlaces:[ {texto:"Descubrir", texto_en:"Discover", url:"nova-imperium/", url_en:"nova-imperium/", pagina:true},
+              {texto:"Demo sin registro", texto_en:"Demo, no sign-up", url:"https://jonelpd.github.io/-Nova-Imperium/index.html"} ],
+    boton:{texto:"Jugar gratis", texto_en:"Play for free", url:"https://jonelpd.github.io/-Nova-Imperium/online.html"} },
   { titulo:"Planeta Nova", titulo_en:"Planeta Nova",
     texto:"Juego educativo y gratuito de matemáticas, programación y lógica para niños de 6 a 12 años: retos que se adaptan a cada niño, 30 niveles de código por bloques, el Planeta Enigma de lógica y panel docente gratis.",
     texto_en:"A free educational math, coding and logic game for kids aged 6 to 12: challenges that adapt to each child, 30 block-coding levels, the Planet Enigma logic puzzles and a free teacher dashboard.",
@@ -200,6 +212,19 @@ window.CAPTURAS = [
 // Carrusel de destacados de la portada (estilo Steam). Cada juego enlaza a su página propia.
 // "capturas": img = miniatura, grande = imagen que se muestra al pasar el ratón.
 window.CARRUSEL = [
+  { titulo:"Nova Imperium", titulo_en:"Nova Imperium", fuente:"cinzel", color:"#f3d28c",
+    pagina:"nova-imperium/", pagina_en:"nova-imperium/",
+    portada:"assets/img/nova-imperium/portada-es.webp", portada_en:"assets/img/nova-imperium/portada-en.webp",
+    texto:"Estrategia espacial multijugador en el navegador. Cuatro razas se disputan cinco galaxias: desarrolla tu planeta, construye flotas, explora y forma alianzas en un universo persistente.",
+    texto_en:"Multiplayer space strategy in your browser. Four races fight over five galaxies: develop your planet, build fleets, explore and form alliances in a persistent universe.",
+    status:"early", tags:["Gratis","Estrategia espacial","Multijugador","Navegador"], tags_en:["Free","Space strategy","Multiplayer","Browser"],
+    precio:"Gratis", precio_en:"Free", gratis:true,
+    demo:"https://jonelpd.github.io/-Nova-Imperium/online.html", extra:{texto:"🛰️ Demo sin registro", texto_en:"🛰️ Demo, no sign-up", url:"https://jonelpd.github.io/-Nova-Imperium/index.html", url_en:"https://jonelpd.github.io/-Nova-Imperium/index.html"},
+    capturas:[
+      {img:"assets/img/nova-imperium/cap-planeta.webp", grande:"assets/img/nova-imperium/cap-planeta-grande.webp"},
+      {img:"assets/img/nova-imperium/cap-batalla.webp", grande:"assets/img/nova-imperium/cap-batalla-grande.webp"},
+      {img:"assets/img/nova-imperium/cap-galaxia.webp", grande:"assets/img/nova-imperium/cap-galaxia-grande.webp"},
+      {img:"assets/img/nova-imperium/cap-razas.webp", grande:"assets/img/nova-imperium/cap-razas-grande.webp"} ] },
   { titulo:"Planeta Nova", titulo_en:"Planeta Nova", fuente:"", color:"#ffd23a",
     pagina:"planeta-nova/", pagina_en:"planeta-nova/",
     portada:"assets/img/planeta-nova/portada-es.webp", portada_en:"assets/img/planeta-nova/portada-en.webp",

@@ -69,7 +69,7 @@ if(car && (window.CARRUSEL||[]).length){
         <div class="car-tags"><span class="status ${cls}">${lbl}</span>${(tr(g,'tags')||[]).map(t=>`<span class="chip">${t}</span>`).join('')}</div>
         <div class="car-buy"><span class="car-price">${tr(g,'precio')||''}</span>
           <a class="btn btn-gold btn-sm" href="${pg}">${TX.see} →</a>
-          <a class="btn btn-ghost btn-sm" href="${BASE+g.demo}">${play} ${g.gratis?TX.free:TX.demo}</a>
+          <a class="btn btn-ghost btn-sm" href="${/^https?:/.test(g.demo)?g.demo:BASE+g.demo}">${play} ${g.gratis?TX.free:TX.demo}</a>
           ${g.compra?`<a class="car-link" href="${g.compra}" target="_blank" rel="noopener">${TX.buy} · ${tr(g,'precio')||''}</a>`:(g.extra?`<a class="car-link" href="${tr(g.extra,'url')}">${tr(g.extra,'texto')}</a>`:'')}</div>
       </div></article>`;
   }).join('');
@@ -262,6 +262,8 @@ document.addEventListener('click',e=>{
   const h=a.getAttribute('href')||''; let ev=null;
   if(h.includes('itch.io/reinos-de-leyenda')) ev='compra-reinos-de-leyenda';
   else if(h.includes('itch.io/tidebound')) ev='compra-tidebound';
+  else if(/Nova-Imperium\/online/.test(h)) ev='jugar-nova-imperium';
+  else if(/Nova-Imperium\/(index\.html)?$/.test(h)) ev='demo-nova-imperium';
   else if(/(^|\/)tidebound\/demo\/?$/.test(h)) ev='demo-tidebound';
   else if(/(^|\/)demo\/?$/.test(h)) ev='demo-reinos-de-leyenda';
   else if(/cronomapa\/jugar\/?$/.test(h)) ev='jugar-cronomapa';
