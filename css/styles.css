@@ -702,3 +702,12 @@ footer{border-top:1px solid var(--line);padding:60px 0 40px;margin-top:40px}
 .pn-learn>div:first-child{grid-column:1/-1}
 .pn-learn>div:first-child .cm-eras{grid-template-columns:repeat(4,1fr)}
 @media (max-width:800px){.pn-learn>div:first-child .cm-eras{grid-template-columns:repeat(2,1fr)}}
+/* Portada con tres tarjetas (Nova Imperium delante) */
+.hero-covers.three{aspect-ratio:1/1.12}
+.hero-covers.three .hero-card{width:72%}
+.hero-covers.three .c2{top:0;right:0;left:auto;bottom:auto;transform:rotate(5deg);z-index:1}
+.hero-covers.three .c1{top:23%;left:0;bottom:auto;transform:rotate(-4deg);z-index:2}
+.hero-covers.three .c3{bottom:0;right:4%;transform:rotate(2deg);z-index:3;border-color:rgba(243,210,140,.6);box-shadow:0 40px 90px -30px rgba(110,160,255,.6),0 0 0 6px rgba(243,210,140,.1)}
+.hero-covers.three .c3 .badge{top:auto;bottom:14px;right:14px}
+.hero-covers.three .hero-card:hover{transform:rotate(0) scale(1.03);z-index:4}
+@media (max-width:980px){.hero-covers.three{aspect-ratio:1/1.32}}
