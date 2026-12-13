@@ -1,122 +1,73 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url>
-    <loc>https://novarisegames.github.io/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="es" href="https://novarisegames.github.io/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://novarisegames.github.io/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://novarisegames.github.io/"/>
+  <url><loc>https://novarisegames.github.io/</loc><lastmod>2026-12-13</lastmod><priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://novarisegames.github.io/"/><xhtml:link rel="alternate" hreflang="en" href="https://novarisegames.github.io/en/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://novarisegames.github.io/"/>
   </url>
-  <url>
-    <loc>https://novarisegames.github.io/en/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="es" href="https://novarisegames.github.io/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://novarisegames.github.io/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://novarisegames.github.io/"/>
+  <url><loc>https://novarisegames.github.io/en/</loc><lastmod>2026-12-13</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://novarisegames.github.io/"/><xhtml:link rel="alternate" hreflang="en" href="https://novarisegames.github.io/en/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://novarisegames.github.io/"/>
   </url>
-  <url>
-    <loc>https://novarisegames.github.io/reinos-de-leyenda/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="es" href="https://novarisegames.github.io/reinos-de-leyenda/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://novarisegames.github.io/en/realms-of-legend/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://novarisegames.github.io/reinos-de-leyenda/"/>
+  <url><loc>https://novarisegames.github.io/reinos-de-leyenda/</loc><lastmod>2026-12-13</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://novarisegames.github.io/reinos-de-leyenda/"/><xhtml:link rel="alternate" hreflang="en" href="https://novarisegames.github.io/en/realms-of-legend/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://novarisegames.github.io/reinos-de-leyenda/"/>
   </url>
-  <url>
-    <loc>https://novarisegames.github.io/en/realms-of-legend/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="es" href="https://novarisegames.github.io/reinos-de-leyenda/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://novarisegames.github.io/en/realms-of-legend/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://novarisegames.github.io/reinos-de-leyenda/"/>
+  <url><loc>https://novarisegames.github.io/en/realms-of-legend/</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://novarisegames.github.io/reinos-de-leyenda/"/><xhtml:link rel="alternate" hreflang="en" href="https://novarisegames.github.io/en/realms-of-legend/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://novarisegames.github.io/reinos-de-leyenda/"/>
   </url>
-  <url>
-    <loc>https://novarisegames.github.io/tidebound/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="es" href="https://novarisegames.github.io/tidebound/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://novarisegames.github.io/en/tidebound/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://novarisegames.github.io/tidebound/"/>
+  <url><loc>https://novarisegames.github.io/tidebound/</loc><lastmod>2026-12-13</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://novarisegames.github.io/tidebound/"/><xhtml:link rel="alternate" hreflang="en" href="https://novarisegames.github.io/en/tidebound/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://novarisegames.github.io/tidebound/"/>
   </url>
-  <url>
-    <loc>https://novarisegames.github.io/en/tidebound/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="es" href="https://novarisegames.github.io/tidebound/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://novarisegames.github.io/en/tidebound/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://novarisegames.github.io/tidebound/"/>
+  <url><loc>https://novarisegames.github.io/en/tidebound/</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://novarisegames.github.io/tidebound/"/><xhtml:link rel="alternate" hreflang="en" href="https://novarisegames.github.io/en/tidebound/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://novarisegames.github.io/tidebound/"/>
   </url>
-  <url>
-    <loc>https://novarisegames.github.io/demo/</loc>
-    <lastmod>2026-11-22</lastmod>
-    <priority>0.7</priority>
+  <url><loc>https://novarisegames.github.io/nova-imperium/</loc><lastmod>2026-12-13</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://novarisegames.github.io/nova-imperium/"/><xhtml:link rel="alternate" hreflang="en" href="https://novarisegames.github.io/en/nova-imperium/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://novarisegames.github.io/nova-imperium/"/>
   </url>
-  <url>
-    <loc>https://novarisegames.github.io/tidebound/demo/</loc>
-    <lastmod>2026-11-22</lastmod>
-    <priority>0.7</priority>
+  <url><loc>https://novarisegames.github.io/en/nova-imperium/</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://novarisegames.github.io/nova-imperium/"/><xhtml:link rel="alternate" hreflang="en" href="https://novarisegames.github.io/en/nova-imperium/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://novarisegames.github.io/nova-imperium/"/>
   </url>
-  <url>
-    <loc>https://novarisegames.github.io/prensa/</loc>
-    <priority>0.5</priority>
-    <xhtml:link rel="alternate" hreflang="es" href="https://novarisegames.github.io/prensa/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://novarisegames.github.io/en/press/"/>
+  <url><loc>https://novarisegames.github.io/cronomapa/</loc><lastmod>2026-12-13</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://novarisegames.github.io/cronomapa/"/><xhtml:link rel="alternate" hreflang="en" href="https://novarisegames.github.io/en/cronomapa/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://novarisegames.github.io/cronomapa/"/>
   </url>
-  <url>
-    <loc>https://novarisegames.github.io/en/press/</loc>
-    <priority>0.5</priority>
-    <xhtml:link rel="alternate" hreflang="es" href="https://novarisegames.github.io/prensa/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://novarisegames.github.io/en/press/"/>
+  <url><loc>https://novarisegames.github.io/en/cronomapa/</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://novarisegames.github.io/cronomapa/"/><xhtml:link rel="alternate" hreflang="en" href="https://novarisegames.github.io/en/cronomapa/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://novarisegames.github.io/cronomapa/"/>
   </url>
-  <url>
-    <loc>https://novarisegames.github.io/comunidad/</loc>
-    <priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="es" href="https://novarisegames.github.io/comunidad/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://novarisegames.github.io/en/community/"/>
+  <url><loc>https://novarisegames.github.io/planeta-nova/</loc><lastmod>2026-12-13</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://novarisegames.github.io/planeta-nova/"/><xhtml:link rel="alternate" hreflang="en" href="https://novarisegames.github.io/en/planeta-nova/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://novarisegames.github.io/planeta-nova/"/>
   </url>
-  <url>
-    <loc>https://novarisegames.github.io/en/community/</loc>
-    <priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="es" href="https://novarisegames.github.io/comunidad/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://novarisegames.github.io/en/community/"/>
+  <url><loc>https://novarisegames.github.io/en/planeta-nova/</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://novarisegames.github.io/planeta-nova/"/><xhtml:link rel="alternate" hreflang="en" href="https://novarisegames.github.io/en/planeta-nova/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://novarisegames.github.io/planeta-nova/"/>
   </url>
-  <url>
-    <loc>https://novarisegames.github.io/cronomapa/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="es" href="https://novarisegames.github.io/cronomapa/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://novarisegames.github.io/en/cronomapa/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://novarisegames.github.io/cronomapa/"/>
+  <url><loc>https://novarisegames.github.io/juegos-educativos/</loc><lastmod>2026-12-13</lastmod><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://novarisegames.github.io/juegos-educativos/"/><xhtml:link rel="alternate" hreflang="en" href="https://novarisegames.github.io/en/educational-games/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://novarisegames.github.io/juegos-educativos/"/>
   </url>
-  <url>
-    <loc>https://novarisegames.github.io/en/cronomapa/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="es" href="https://novarisegames.github.io/cronomapa/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://novarisegames.github.io/en/cronomapa/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://novarisegames.github.io/cronomapa/"/>
+  <url><loc>https://novarisegames.github.io/en/educational-games/</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://novarisegames.github.io/juegos-educativos/"/><xhtml:link rel="alternate" hreflang="en" href="https://novarisegames.github.io/en/educational-games/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://novarisegames.github.io/juegos-educativos/"/>
   </url>
-  <url>
-    <loc>https://novarisegames.github.io/cronomapa/jugar/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+  <url><loc>https://novarisegames.github.io/prensa/</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://novarisegames.github.io/prensa/"/><xhtml:link rel="alternate" hreflang="en" href="https://novarisegames.github.io/en/press/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://novarisegames.github.io/prensa/"/>
   </url>
-  <url><loc>https://novarisegames.github.io/juegos-educativos/</loc><lastmod>2026-12-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://novarisegames.github.io/en/educational-games/</loc><lastmod>2026-12-05</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://novarisegames.github.io/planeta-nova/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://novarisegames.github.io/en/planeta-nova/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://novarisegames.github.io/planeta-nova/jugar/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://novarisegames.github.io/nova-imperium/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://novarisegames.github.io/en/nova-imperium/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://novarisegames.github.io/en/press/</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://novarisegames.github.io/prensa/"/><xhtml:link rel="alternate" hreflang="en" href="https://novarisegames.github.io/en/press/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://novarisegames.github.io/prensa/"/>
+  </url>
+  <url><loc>https://novarisegames.github.io/comunidad/</loc><lastmod>2026-11-22</lastmod><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://novarisegames.github.io/comunidad/"/><xhtml:link rel="alternate" hreflang="en" href="https://novarisegames.github.io/en/community/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://novarisegames.github.io/comunidad/"/>
+  </url>
+  <url><loc>https://novarisegames.github.io/en/community/</loc><lastmod>2026-11-22</lastmod><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://novarisegames.github.io/comunidad/"/><xhtml:link rel="alternate" hreflang="en" href="https://novarisegames.github.io/en/community/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://novarisegames.github.io/comunidad/"/>
+  </url>
+  <url><loc>https://novarisegames.github.io/aviso-legal/</loc><lastmod>2026-11-22</lastmod><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://novarisegames.github.io/aviso-legal/"/><xhtml:link rel="alternate" hreflang="en" href="https://novarisegames.github.io/en/legal-notice/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://novarisegames.github.io/aviso-legal/"/>
+  </url>
+  <url><loc>https://novarisegames.github.io/en/legal-notice/</loc><lastmod>2026-11-22</lastmod><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://novarisegames.github.io/aviso-legal/"/><xhtml:link rel="alternate" hreflang="en" href="https://novarisegames.github.io/en/legal-notice/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://novarisegames.github.io/aviso-legal/"/>
+  </url>
+  <url><loc>https://novarisegames.github.io/privacidad/</loc><lastmod>2026-11-26</lastmod><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://novarisegames.github.io/privacidad/"/><xhtml:link rel="alternate" hreflang="en" href="https://novarisegames.github.io/en/privacy/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://novarisegames.github.io/privacidad/"/>
+  </url>
+  <url><loc>https://novarisegames.github.io/en/privacy/</loc><lastmod>2026-11-26</lastmod><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://novarisegames.github.io/privacidad/"/><xhtml:link rel="alternate" hreflang="en" href="https://novarisegames.github.io/en/privacy/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://novarisegames.github.io/privacidad/"/>
+  </url>
+  <url><loc>https://novarisegames.github.io/demo/</loc><lastmod>2026-11-22</lastmod><priority>0.7</priority></url>
+  <url><loc>https://novarisegames.github.io/tidebound/demo/</loc><lastmod>2026-11-22</lastmod><priority>0.7</priority></url>
+  <url><loc>https://novarisegames.github.io/cronomapa/jugar/</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://novarisegames.github.io/planeta-nova/jugar/</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
 </urlset>
