@@ -1,0 +1,113 @@
+name: IndexNow - public page updates
+on:
+  push:
+    branches: [main]
+    paths:
+      - '**/*.html'
+      - 'sitemap.xml'
+  workflow_dispatch:
+    inputs:
+      urls:
+        description: 'Canonical URLs from sitemap.xml, separated by spaces'
+        required: true
+        default: 'https://novarisegames.github.io/creaciones/ https://novarisegames.github.io/en/creations/'
+permissions:
+  contents: read
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      SITE: https://novarisegames.github.io/
+      INDEXNOW_KEY: 36a033cfb3cb4eaba36de989d1b8577f
+      BEFORE: ${{ github.event.before }}
+      MANUAL_URLS: ${{ inputs.urls }}
+      EVENT_NAME: ${{ github.event_name }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Notify only changed and deployed public pages
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import json, os, pathlib, subprocess, time, urllib.parse, urllib.request, urllib.error
+          import xml.etree.ElementTree as ET
+          site = os.environ["SITE"]
+          key = os.environ["INDEXNOW_KEY"]
+          host = urllib.parse.urlsplit(site).netloc
+          ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+          def urls_from_xml(data):
+              return {n.text.strip() for n in ET.fromstring(data).findall("s:url/s:loc", ns)
+                      if n.text and n.text.strip().startswith(site)}
+          def page_path(url):
+              relative = url[len(site):]
+              if not relative or relative.endswith("/"):
+                  relative += "index.html"
+              if not relative.endswith(".html") or ".." in pathlib.PurePosixPath(relative).parts:
+                  raise ValueError("Unexpected sitemap URL: " + url)
+              return relative
+          current = urls_from_xml(pathlib.Path("sitemap.xml").read_bytes())
+          if os.environ["EVENT_NAME"] == "workflow_dispatch":
+              selected = set(os.environ["MANUAL_URLS"].split())
+              if not selected or not selected <= current:
+                  raise SystemExit("Manual URLs must be listed in sitemap.xml")
+          else:
+              before = os.environ["BEFORE"]
+              if not before or before == "0" * 40:
+                  raise SystemExit("No reliable previous commit; use manual dispatch")
+              changed = set(subprocess.check_output(
+                  ["git", "diff", "--no-renames", "--name-only", "-z", before, "HEAD"]
+              ).decode().split("\x00"))
+              old = urls_from_xml(subprocess.check_output(["git", "show", before + ":sitemap.xml"]))
+              selected = {url for url in current if page_path(url) in changed or url not in old}
+          if not selected:
+              print("No changed or newly listed public HTML pages.")
+              raise SystemExit(0)
+          expected = {url: pathlib.Path(page_path(url)).read_bytes() for url in sorted(selected)}
+          key_url = site + key + ".txt"
+          def get(url):
+              sep = "&" if "?" in url else "?"
+              req = urllib.request.Request(url + sep + "indexnow_check=" + str(time.time_ns()),
+                                           headers={"Cache-Control": "no-cache", "User-Agent": "NovaRise-IndexNow/1.0"})
+              with urllib.request.urlopen(req, timeout=12) as res:
+                  if res.status != 200 or urllib.parse.urlsplit(res.geturl()).netloc != host:
+                      raise ValueError("Unexpected HTTP response or host")
+                  return res.read()
+          deadline = time.monotonic() + 420
+          while True:
+              pending = []
+              try:
+                  key_ok = get(key_url).decode("utf-8").strip() == key
+              except (OSError, ValueError):
+                  key_ok = False
+              for url, body in expected.items():
+                  try:
+                      if get(url) != body:
+                          pending.append(url)
+                  except (OSError, ValueError):
+                      pending.append(url)
+              if key_ok and not pending:
+                  break
+              if time.monotonic() >= deadline:
+                  raise SystemExit("Deployment not verified. No IndexNow request sent. Retry after publication.")
+              print("Waiting for public deployment:", len(pending), "pages pending", flush=True)
+              time.sleep(20)
+          payload = json.dumps({"host": host, "key": key, "keyLocation": key_url,
+                                "urlList": sorted(expected)}).encode("utf-8")
+          req = urllib.request.Request("https://api.indexnow.org/indexnow", data=payload,
+                                       headers={"Content-Type": "application/json; charset=utf-8"},
+                                       method="POST")
+          try:
+              with urllib.request.urlopen(req, timeout=30) as res:
+                  code = res.status
+                  print("IndexNow HTTP", code, "- URLs:", len(expected))
+                  if code == 202:
+                      print("Request received; key validation pending.")
+                  elif code != 200:
+                      raise SystemExit("Unexpected IndexNow response")
+          except urllib.error.HTTPError as err:
+              raise SystemExit("IndexNow rejected request: HTTP " + str(err.code))
+          PY
