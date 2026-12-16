@@ -262,6 +262,7 @@ document.addEventListener('click',e=>{
   const h=a.getAttribute('href')||''; let ev=null;
   if(h.includes('itch.io/reinos-de-leyenda')) ev='compra-reinos-de-leyenda';
   else if(h.includes('itch.io/tidebound')) ev='compra-tidebound';
+  else if(h.includes('itch.io/galactic-worlds')) ev='compra-galactic-worlds';
   else if(/Nova-Imperium\/online/.test(h)) ev='jugar-nova-imperium';
   else if(/Nova-Imperium\/(index\.html)?$/.test(h)) ev='demo-nova-imperium';
   else if(/(^|\/)tidebound\/demo\/?$/.test(h)) ev='demo-tidebound';

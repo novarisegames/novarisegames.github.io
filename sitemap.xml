@@ -66,14 +66,14 @@
   <url><loc>https://novarisegames.github.io/en/privacy/</loc><lastmod>2026-11-26</lastmod><priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://novarisegames.github.io/privacidad/"/><xhtml:link rel="alternate" hreflang="en" href="https://novarisegames.github.io/en/privacy/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://novarisegames.github.io/privacidad/"/>
   </url>
+  <url><loc>https://novarisegames.github.io/creaciones/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://novarisegames.github.io/creaciones/"/><xhtml:link rel="alternate" hreflang="en" href="https://novarisegames.github.io/en/creations/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://novarisegames.github.io/creaciones/"/>
+  </url>
+  <url><loc>https://novarisegames.github.io/en/creations/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://novarisegames.github.io/creaciones/"/><xhtml:link rel="alternate" hreflang="en" href="https://novarisegames.github.io/en/creations/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://novarisegames.github.io/creaciones/"/>
+  </url>
   <url><loc>https://novarisegames.github.io/demo/</loc><lastmod>2026-11-22</lastmod><priority>0.7</priority></url>
   <url><loc>https://novarisegames.github.io/tidebound/demo/</loc><lastmod>2026-11-22</lastmod><priority>0.7</priority></url>
   <url><loc>https://novarisegames.github.io/cronomapa/jugar/</loc><lastmod>2026-12-13</lastmod><priority>0.7</priority></url>
   <url><loc>https://novarisegames.github.io/planeta-nova/jugar/</loc><lastmod>2026-12-06</lastmod><priority>0.7</priority></url>
-  <url><loc>https://novarisegames.github.io/creaciones/</loc><lastmod>2026-12-15</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://novarisegames.github.io/creaciones/"/><xhtml:link rel="alternate" hreflang="en" href="https://novarisegames.github.io/en/creations/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://novarisegames.github.io/creaciones/"/>
-  </url>
-  <url><loc>https://novarisegames.github.io/en/creations/</loc><lastmod>2026-12-15</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://novarisegames.github.io/creaciones/"/><xhtml:link rel="alternate" hreflang="en" href="https://novarisegames.github.io/en/creations/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://novarisegames.github.io/creaciones/"/>
-  </url>
 </urlset>
