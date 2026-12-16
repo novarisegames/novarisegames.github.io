@@ -732,3 +732,11 @@ footer{border-top:1px solid var(--line);padding:60px 0 40px;margin-top:40px}
 .hero-covers.three .c3 .badge{top:auto;bottom:14px;right:14px}
 .hero-covers.three .hero-card:hover{transform:rotate(0) scale(1.03);z-index:4}
 @media (max-width:980px){.hero-covers.three{aspect-ratio:1/1.32}}
+
+/* Barra de promoción temporal */
+.promo-bar{position:fixed;left:16px;bottom:16px;z-index:60;max-width:min(620px,calc(100vw - 112px));display:flex;align-items:center;gap:12px;padding:10px 12px 10px 16px;border:1px solid rgba(232,182,90,.55);border-radius:16px;background:rgba(16,14,36,.96);box-shadow:0 10px 34px rgba(0,0,0,.5);font-size:.9rem;line-height:1.35;color:#ece9f6;animation:promoIn .5s ease both}
+.promo-bar .btn{flex:none;white-space:nowrap}
+.promo-bar button{flex:none;background:none;border:0;color:#a29cbf;font-size:1.4rem;line-height:1;cursor:pointer;padding:2px 4px}
+.promo-bar button:hover{color:#fff}
+@keyframes promoIn{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+@media (max-width:560px){.promo-bar{left:10px;bottom:10px;max-width:calc(100vw - 92px);flex-wrap:wrap;gap:8px;font-size:.82rem;padding:10px 30px 10px 12px}.promo-bar button{position:absolute;top:4px;right:6px}}

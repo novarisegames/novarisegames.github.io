@@ -291,3 +291,16 @@ document.addEventListener('click',e=>{
   const list=sh.map(b=>({src:b.dataset.big,title:b.dataset.t}));
   sh.forEach((b,k)=>b.addEventListener('click',()=>openLb(list,k,true)));
 })();
+
+// Barra de promoción temporal (window.PROMO en config.js)
+(function(){
+  const P=window.PROMO; if(!P) return;
+  const now=Date.now(); if(now<Date.parse(P.desde)||now>Date.parse(P.hasta)) return;
+  const key='promo-cerrada-'+P.id;
+  try{ if(localStorage.getItem(key)) return; }catch(_){}
+  const d=document.createElement('div'); d.className='promo-bar'; d.setAttribute('role','region'); d.setAttribute('aria-label',LANG==='en'?'Offer':'Oferta');
+  d.innerHTML=`<span>${tr(P,'texto')}</span><a class="btn btn-gold btn-sm" href="${P.url}" target="_blank" rel="noopener" data-promo>${tr(P,'boton')}</a><button type="button" aria-label="${LANG==='en'?'Close':'Cerrar'}">×</button>`;
+  d.querySelector('button').onclick=()=>{ d.remove(); try{ localStorage.setItem(key,'1'); }catch(_){} };
+  d.querySelector('a').addEventListener('click',()=>{ try{ window.goatcounter&&window.goatcounter.count({path:'promo-'+P.id,title:'promo-'+P.id+' ('+LANG+')',event:true}); }catch(_){} });
+  document.body.appendChild(d);
+})();

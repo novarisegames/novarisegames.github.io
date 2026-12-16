@@ -12,6 +12,15 @@ window.TIENDA = {
 
 /* Diario de desarrollo (sección «Novedades»). La más reciente, arriba.
    fecha: "AAAA-MM-DD" (opcional) · etiqueta: texto corto, p. ej. "v0.4" o "Demo" */
+// Promoción temporal: se muestra sola entre "desde" y "hasta" (hora de Madrid)
+window.PROMO = {
+  id:"invierno-2026", desde:"2026-12-17T19:00:00+01:00", hasta:"2027-01-05T19:00:00+01:00",
+  url:"https://itch.io/s/239575/rebajas-de-invierno-novarise-winter-sale",
+  texto:"❄️ Rebajas de invierno: Reinos de Leyenda y Tidebound a 0,99 $, o los dos por 1,49 $",
+  texto_en:"❄️ Winter sale: Realms of Legend and Tidebound for $0.99, or both for $1.49",
+  boton:"Ver la oferta", boton_en:"See the deal"
+};
+
 window.NOVEDADES = [
   { fecha:"2026-12-12", etiqueta:"Nuevo juego", etiqueta_en:"New game",
     titulo:"¡Llega Nova Imperium, estrategia espacial multijugador!", titulo_en:"Nova Imperium is here: multiplayer space strategy!",
