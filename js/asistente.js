@@ -9,7 +9,8 @@
     itchRL:'https://novarisegames.itch.io/reinos-de-leyenda', itchTB:'https://novarisegames.itch.io/tidebound', itch:'https://novarisegames.itch.io',
     cronos:HOME+'#cronos', faq:HOME+'#faq', comunidad:HOME+(LANG==='en'?'community/':'comunidad/'), prensa:HOME+(LANG==='en'?'press/':'prensa/'),
     privacidad:HOME+(LANG==='en'?'privacy/':'privacidad/'), mail:'mailto:novarisegames26@gmail.com',
-    fb:'https://www.facebook.com/novarisegames', ig:'https://www.instagram.com/novarise_games/', tt:'https://www.tiktok.com/@novarise_games'
+    fb:'https://www.facebook.com/novarisegames', ig:'https://www.instagram.com/novarise_games/', tt:'https://www.tiktok.com/@novarise_games',
+    yt:'https://www.youtube.com/@horizonteinfinitonr'
   };
   const L=(es,en)=>LANG==='en'?en:es;
   // Intenciones: k = palabras clave (sin tildes), r = respuesta, b = botones [texto, enlace]
@@ -65,9 +66,12 @@
     {id:'contacto',k:['contacto','contactar','email','correo','escribir','hablar con','contact','mail','write to'],
      r:L('Puedes escribirnos a <b>novarisegames26@gmail.com</b>. También estamos en Facebook, Instagram y TikTok.','You can email us at <b>novarisegames26@gmail.com</b>. We\'re also on Facebook, Instagram and TikTok.'),
      b:[[L('✉ Escribir un correo','✉ Send an email'),U.mail]]},
+    {id:'youtube',k:['youtube','you tube','canal','channel','horizonte infinito','horizonteinfinitonr'],
+     r:L('<b>Horizonte Infinito</b> es el canal de divulgación de NovaRise Games en YouTube. Exploramos la ciencia, la inteligencia artificial y los misterios del universo.','<b>Horizonte Infinito</b> is our Spanish-language science channel on YouTube. We explore artificial intelligence and the mysteries of the universe.'),
+     b:[[L('Ver canal en YouTube','Watch on YouTube'),U.yt]]},
     {id:'redes',k:['redes','facebook','instagram','tiktok','seguir','siganme','social','follow','novedades','noticias','news'],
      r:L('¡Síguenos para ver arte, novedades y avances! Publicamos varias veces por semana.','Follow us for art, news and sneak peeks! We post several times a week.'),
-     b:[['Facebook',U.fb],['Instagram',U.ig],['TikTok',U.tt]]},
+     b:[['Facebook',U.fb],['Instagram',U.ig],['TikTok',U.tt],['YouTube · Horizonte Infinito',U.yt]]},
     {id:'prensa',k:['prensa','periodista','youtuber','streamer','kit de prensa','presskit','press','journalist','review','analisis'],
      r:L('En el <b>kit de prensa</b> tienes logos, capturas, portadas y datos de los juegos. Para claves o entrevistas, escríbenos.','Our <b>press kit</b> has logos, screenshots, covers and game facts. For keys or interviews, email us.'),
      b:[[L('Kit de prensa','Press kit'),U.prensa],[L('✉ Correo','✉ Email'),U.mail]]},

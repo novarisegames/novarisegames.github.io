@@ -273,6 +273,7 @@ document.addEventListener('click',e=>{
   else if(h.includes('facebook.com/novarisegames')||h.includes('facebook.com/1497432843450057')) ev='red-facebook';
   else if(h.includes('instagram.com/novarise_games')) ev='red-instagram';
   else if(h.includes('tiktok.com/@novarise_games')) ev='red-tiktok';
+  else if(h==='https://www.youtube.com/@horizonteinfinitonr') ev='red-youtube';
   if(ev) try{ window.goatcounter.count({path:ev,title:ev+' ('+LANG+')',event:true}); }catch(_){}
 });
 

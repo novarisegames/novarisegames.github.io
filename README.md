@@ -49,6 +49,16 @@ en el kit de prensa y en los datos para Google (sameAs). Los clics se cuentan en
 red-facebook, red-instagram y red-tiktok. Las publicaciones se programan en Buffer; las imágenes que usan
 están en assets/promo/.
 
+## Horizonte Infinito
+
+[Horizonte Infinito](https://www.youtube.com/@horizonteinfinitonr) es el canal de divulgación científica de NovaRise Games.
+Explora la inteligencia artificial y los misterios del universo. Conserva su nombre y su identidad en YouTube.
+
+Las portadas en español e inglés lo presentan en «Nuestros proyectos» (`#horizonte-infinito`),
+con acceso desde «Creadores». El enlace también aparece en las redes, los pies de página de los juegos,
+el kit de prensa y el asistente. En las páginas que cargan `js/main.js`, GoatCounter registra los clics
+como `red-youtube`. No se carga ningún reproductor externo.
+
 ## Carrusel de destacados
 
 El carrusel de la portada (estilo Steam) se rellena desde `window.CARRUSEL` en `js/config.js`:
