@@ -275,6 +275,7 @@ document.addEventListener('click',e=>{
   else if(h.includes('instagram.com/novarise_games')) ev='red-instagram';
   else if(h.includes('tiktok.com/@novarise_games')) ev='red-tiktok';
   else if(h==='https://www.youtube.com/@horizonteinfinitonr') ev='red-youtube';
+  else if(/^https:\/\/novarisegames\.itch\.io\/?$/.test(h)) ev='seguir-itch';
   if(ev) try{ window.goatcounter.count({path:ev,title:ev+' ('+LANG+')',event:true}); }catch(_){}
 });
 
@@ -311,4 +312,15 @@ document.addEventListener('click',e=>{
   const now=Date.now(); if(now<Date.parse(N.desde)||now>Date.parse(N.hasta)) return;
   const hat='<svg viewBox="0 0 64 56" aria-hidden="true"><path d="M8 44 C14 22 30 6 50 8 C44 14 42 22 46 30 L54 42 Z" fill="#d7263d"/><path d="M8 44 C14 22 30 6 50 8 C40 12 30 22 24 42 Z" fill="#a3132a" opacity=".55"/><rect x="2" y="38" width="56" height="13" rx="6.5" fill="#f4f1ea"/><circle cx="52" cy="9" r="7.5" fill="#f4f1ea"/></svg>';
   document.querySelectorAll('a.logo').forEach(a=>{ if(a.querySelector('.xmas-hat')) return; const s=document.createElement('span'); s.className='xmas-hat'; s.innerHTML=hat; a.appendChild(s); a.classList.add('has-hat'); });
+})();
+
+// Bloque «Sigue a NovaRise» al final de las páginas de juegos
+(function(){
+  if(!document.body.classList.contains('gp')) return;
+  const ft=document.querySelector('footer'); if(!ft||document.querySelector('.follow-band')) return;
+  const es=LANG!=='en';
+  const L=[['itch.io','https://novarisegames.itch.io','seguir-itch'],['TikTok','https://www.tiktok.com/@novarise_games','red-tiktok'],['Instagram','https://www.instagram.com/novarise_games/','red-instagram'],['YouTube','https://www.youtube.com/@horizonteinfinitonr','red-youtube']];
+  const sec=document.createElement('section'); sec.className='follow-band';
+  sec.innerHTML=`<div class="wrap"><div class="fb-in"><div><span class="eyebrow">${es?'No te pierdas nada':'Stay in the loop'}</span><h2 class="title">${es?'Sigue a NovaRise Games':'Follow NovaRise Games'}</h2><p>${es?'Retos, novedades, ofertas y juegos nuevos. En itch.io te avisamos de cada actualización.':'Challenges, news, deals and new games. On itch.io you get notified of every update.'}</p></div><div class="fb-links">${L.map(([n,u])=>`<a class="btn ${n==='itch.io'?'btn-gold':'btn-ghost'}" href="${u}" target="_blank" rel="noopener">${n==='itch.io'?(es?'Seguir en itch.io':'Follow on itch.io'):n}</a>`).join('')}</div></div></div>`;
+  ft.parentNode.insertBefore(sec,ft);
 })();

@@ -747,3 +747,10 @@ footer{border-top:1px solid var(--line);padding:60px 0 40px;margin-top:40px}
 .xmas-hat svg{display:block;width:100%;height:auto}
 footer .xmas-hat{font-size:46px}
 @media (max-width:560px){.xmas-hat{font-size:36px}}
+
+/* Bloque «Sigue a NovaRise» en páginas de juegos */
+.follow-band{padding:20px 0 70px}
+.follow-band .fb-in{display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap;padding:clamp(24px,4vw,40px);border:1px solid var(--line);border-radius:22px;background:linear-gradient(135deg,rgba(123,92,255,.14),rgba(232,182,90,.08))}
+.follow-band .title{margin:.3rem 0 .5rem}
+.follow-band p{color:var(--muted);max-width:520px;margin:0}
+.follow-band .fb-links{display:flex;gap:10px;flex-wrap:wrap}
