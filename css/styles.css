@@ -754,3 +754,9 @@ footer .xmas-hat{font-size:46px}
 .follow-band .title{margin:.3rem 0 .5rem}
 .follow-band p{color:var(--muted);max-width:520px;margin:0}
 .follow-band .fb-links{display:flex;gap:10px;flex-wrap:wrap}
+
+/* Juegos educativos por edades */
+.edu-ages{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.edu-age h3{font-size:1.12rem;margin:.35rem 0 .7rem;line-height:1.3}
+.edu-age ul{margin:0;padding-left:1.1rem;color:var(--muted);font-size:.93rem;display:grid;gap:.45rem}
+.edu-age b{color:var(--text)}
