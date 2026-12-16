@@ -304,3 +304,11 @@ document.addEventListener('click',e=>{
   d.querySelector('a').addEventListener('click',()=>{ try{ window.goatcounter&&window.goatcounter.count({path:'promo-'+P.id,title:'promo-'+P.id+' ('+LANG+')',event:true}); }catch(_){} });
   document.body.appendChild(d);
 })();
+
+// Gorro de Navidad sobre el icono del logo (window.NAVIDAD en config.js)
+(function(){
+  const N=window.NAVIDAD; if(!N) return;
+  const now=Date.now(); if(now<Date.parse(N.desde)||now>Date.parse(N.hasta)) return;
+  const hat='<svg viewBox="0 0 64 56" aria-hidden="true"><path d="M8 44 C14 22 30 6 50 8 C44 14 42 22 46 30 L54 42 Z" fill="#d7263d"/><path d="M8 44 C14 22 30 6 50 8 C40 12 30 22 24 42 Z" fill="#a3132a" opacity=".55"/><rect x="2" y="38" width="56" height="13" rx="6.5" fill="#f4f1ea"/><circle cx="52" cy="9" r="7.5" fill="#f4f1ea"/></svg>';
+  document.querySelectorAll('a.logo').forEach(a=>{ if(a.querySelector('.xmas-hat')) return; const s=document.createElement('span'); s.className='xmas-hat'; s.innerHTML=hat; a.appendChild(s); a.classList.add('has-hat'); });
+})();

@@ -740,3 +740,10 @@ footer{border-top:1px solid var(--line);padding:60px 0 40px;margin-top:40px}
 .promo-bar button:hover{color:#fff}
 @keyframes promoIn{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
 @media (max-width:560px){.promo-bar{left:10px;bottom:10px;max-width:calc(100vw - 92px);flex-wrap:wrap;gap:8px;font-size:.82rem;padding:10px 30px 10px 12px}.promo-bar button{position:absolute;top:4px;right:6px}}
+
+/* Gorro de Navidad sobre el icono del logo */
+.logo.has-hat{position:relative}
+.xmas-hat{position:absolute;pointer-events:none;width:.62em;top:-.24em;left:.2em;font-size:52px;transform:rotate(-14deg);filter:drop-shadow(0 2px 3px rgba(0,0,0,.45))}
+.xmas-hat svg{display:block;width:100%;height:auto}
+footer .xmas-hat{font-size:46px}
+@media (max-width:560px){.xmas-hat{font-size:36px}}

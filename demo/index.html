@@ -1184,7 +1184,8 @@ function check(){if(S.over)return;const pc=castles('p').length,ph=H.some(h=>h.si
  if(!pc&&!ph){S.over=1;sfx('lose');wait('<h2>Derrota</h2><p>Tu reino ha caído.</p>','Jugar de nuevo').then(init)}
  else if(S.mp?(!castles('r').length&&!H.some(h=>h.side==='r')):(!castles('r').length&&!castles('b').length)){S.over=1;sfx('win');ach('VICTORY');wait(`<h2>¡Victoria!</h2><p>Los reinos rivales han caído en ${S.day} días.</p>`,'Jugar de nuevo').then(init)}}
 const DEMO=true,DEMO_DAYS=5,FULL_URL="https://novarisegames.itch.io/reinos-de-leyenda";
-function demoEnd(){show(`<div class=pn><h2>Fin de la demo</h2><p>Has jugado los primeros 5 días de <b>Reinos de Leyenda</b>. En el juego completo sigues hasta conquistar los castillos rivales, con la campaña de 6 misiones, los 7 reinos, 14 héroes y 39 criaturas.</p><p>Tu partida de la demo queda guardada; no se transfiere al juego completo.</p><div class=bbar><button id=dbuy>Conseguir el juego completo</button><button id=dnew>Nueva partida demo</button></div></div>`);$("dbuy").onclick=()=>window.open(FULL_URL,"_blank");$("dnew").onclick=()=>{try{localStorage.clear()}catch(e){}location.reload()}}
+const DEMO_TX={es:['Fin de la demo','Has jugado los primeros 5 días de <b>Reinos de Leyenda</b>. En el juego completo sigues hasta conquistar los castillos rivales, con la campaña de 6 misiones, los 7 reinos, 14 héroes y 39 criaturas.','Tu partida de la demo queda guardada; no se transfiere al juego completo.','Nueva partida demo'],en:['End of the demo','You have played the first 5 days of <b>Realms of Legend</b>. In the full game you keep going until you conquer the rival castles, with the 6-mission campaign, all 7 realms, 14 heroes and 39 creatures.','Your demo game stays saved; it does not carry over to the full game.','New demo game'],pt:['Fim da demo','Você jogou os primeiros 5 dias de <b>Reinos de Lenda</b>. No jogo completo você continua até conquistar os castelos rivais, com a campanha de 6 missões, os 7 reinos, 14 heróis e 39 criaturas.','Sua partida da demo fica salva; ela não passa para o jogo completo.','Nova partida demo'],fr:['Fin de la démo','Vous avez joué les 5 premiers jours de <b>Royaumes de Légende</b>. Dans le jeu complet, vous continuez jusqu’à conquérir les châteaux rivaux, avec la campagne de 6 missions, les 7 royaumes, 14 héros et 39 créatures.','Votre partie de démo reste sauvegardée ; elle n’est pas transférée au jeu complet.','Nouvelle partie démo']};
+function demoEnd(){const D=DEMO_TX[LANG]||DEMO_TX.en;show(`<div class=pn><h2>${D[0]}</h2><p>${D[1]}</p><p>${D[2]}</p><p style="font-size:14px">${window.NRX?NRX.priceNote(LANG):""}</p><div class=bbar><button id=dbuy>${window.NRX?NRX.buyLabel(LANG):"Conseguir el juego completo"}</button><button id=dnew>${D[3]}</button></div>${window.NRX?NRX.follow(LANG,"reinos","https://novarisegames.itch.io/reinos-de-leyenda"):""}</div>`);$("dbuy").onclick=()=>{window.NRX&&NRX.track("demo-fin-reinos-compra");window.open(FULL_URL,"_blank")};$("dnew").onclick=()=>{try{localStorage.clear()}catch(e){}location.reload()}}
 async function endDay(){if(busy||S.over)return;if(DEMO&&S.day>=DEMO_DAYS){demoEnd();return}busy=true;ui();if(S.mp&&MP.role==='h'){await mpPush('g');return}EV.length=0;if(!S.mp){await aiTurn();if(EV.length)await wait('<h2>Mientras tanto…</h2><p>'+EV.join('<br>')+'</p>')}S.day++;
  const inc=500*castles('p').length+500*castles('p').filter(c=>c.b&&c.b.ah).length+300*O.filter(o=>o.t==='m'&&o.o==='p'&&(!o.r||o.r==='g')).length;S.gold+=inc;O.forEach(o=>{if(o.t==='m'&&o.o==='p'&&o.r&&o.r!=='g')S.res[o.r]+=o.r==='c'?1:2});if(S.mp){const cr=castles('r');FA.r.gold+=500*cr.length+500*cr.filter(c=>c.b&&c.b.ah).length+300*O.filter(o=>o.t==='m'&&o.o==='r'&&(!o.r||o.r==='g')).length;O.forEach(o=>{if(o.t==='m'&&o.o==='r'&&o.r&&o.r!=='g')FA.r.res[o.r]+=o.r==='c'?1:2})}
  if((S.day-1)%7===0){O.forEach(o=>{if(o.t==='d')o.st+=o.gr;if(o.t==='C')o.ro.forEach(k=>o.st[k]+=GW[k])});const ev=[['Lobo','lobo'],['Orco','orco'],['Arquero','arq'],['Grifo','grif']][R(0,3)];O.forEach(o=>{if(o.t==='d'&&o.k===ev[1])o.st+=o.gr;if(o.t==='C'&&o.st[ev[1]]!=null)o.st[ev[1]]+=3});msg(`Semana del ${ev[0]}: crece la población.`)}
@@ -1235,4 +1236,33 @@ function frame(ts){const t=ts/1000;{const p1=document.getElementById('pt'),p2=do
   for(const h of H){if(h.side!=='p'&&!V[h.y*N+h.x])continue;if(h.dx==null){h.dx=h.x;h.dy=h.y}const ex=h.x-h.dx,ey=h.y-h.dy;h.dx+=ex*.22;h.dy+=ey*.22;if(Math.abs(ex)>.05)h.fx=ex>0?1:-1;drawHero(h,(h.dx+.5)*CS,(h.dy+.5)*CS-6,t,Math.abs(ex)+Math.abs(ey)>.06)}}tutRing(t);
  requestAnimationFrame(frame)}
 img.onload=()=>{buildWater();init();requestAnimationFrame(frame)};img.src=IMG;
-</script><script>document.addEventListener("keydown",function(e){if(e.key==="F11"||e.key==="f"||e.key==="F"){if(e.key==="F11")e.preventDefault();var d=document;if(!d.fullscreenElement&&d.documentElement.requestFullscreen)d.documentElement.requestFullscreen();else if(d.exitFullscreen)d.exitFullscreen()}});</script></body></html>
+</script><script>document.addEventListener("keydown",function(e){if(e.key==="F11"||e.key==="f"||e.key==="F"){if(e.key==="F11")e.preventDefault();var d=document;if(!d.fullscreenElement&&d.documentElement.requestFullscreen)d.documentElement.requestFullscreen();else if(d.exitFullscreen)d.exitFullscreen()}});</script><script>// NovaRise: pantalla final de las demos (precio, rebajas y redes). Sin dependencias.
+(function(){
+  var SALE={desde:Date.parse('2026-12-17T19:00:00+01:00'),hasta:Date.parse('2027-01-05T19:00:00+01:00'),precio:'0,99 $',precio_en:'$0.99'};
+  var T={
+    es:{full:'1,99 $',buy:'Conseguir el juego completo',sale:'Rebajas de invierno: ',until:'hasta el 5 de enero',once:'Pago único en itch.io, con todas las actualizaciones.',follow:'Sigue a NovaRise Games',more:'Más juegos gratis'},
+    en:{full:'$1.99',buy:'Get the full game',sale:'Winter sale: ',until:'until January 5',once:'One-time payment on itch.io, every update included.',follow:'Follow NovaRise Games',more:'More free games'},
+    pt:{full:'US$ 1,99',buy:'Obter o jogo completo',sale:'Promoção de inverno: ',until:'até 5 de janeiro',once:'Pagamento único no itch.io, com todas as atualizações.',follow:'Siga a NovaRise Games',more:'Mais jogos grátis'},
+    fr:{full:'1,99 $',buy:'Obtenir le jeu complet',sale:'Soldes d’hiver : ',until:'jusqu’au 5 janvier',once:'Paiement unique sur itch.io, toutes les mises à jour incluses.',follow:'Suivez NovaRise Games',more:'Plus de jeux gratuits'}
+  };
+  function L(l){return T[l]||T.en}
+  function onSale(){var n=Date.now();return n>=SALE.desde&&n<=SALE.hasta}
+  function price(l){return onSale()?({es:SALE.precio,pt:'US$ 0,99',fr:'0,99 $'}[l]||SALE.precio_en):L(l).full}
+  function count(ev){try{window.goatcounter&&window.goatcounter.count({path:ev,title:ev,event:true})}catch(_){}}
+  window.NRX={
+    onSale:onSale,
+    buyLabel:function(l){return L(l).buy+' · '+price(l)},
+    priceNote:function(l){var t=L(l);return onSale()?'<b style="color:#ffd27a">'+t.sale+'<s style="opacity:.6">'+t.full+'</s> → '+price(l)+'</b> '+t.until+'. '+t.once:t.once},
+    follow:function(l,game,itch){var t=L(l),b='display:inline-block;margin:4px;padding:7px 12px;border-radius:999px;border:1px solid rgba(255,210,122,.55);color:#ffe9b8;text-decoration:none;font:600 13px/1.2 system-ui,sans-serif;background:rgba(0,0,0,.25)';
+      var h='<div class="nrx-follow" style="margin-top:12px;text-align:center"><div style="font:600 13px system-ui,sans-serif;opacity:.85;margin-bottom:4px">'+t.follow+'</div>'+
+        '<a style="'+b+'" href="'+itch+'" target="_blank" rel="noopener" data-nrx="itch">itch.io</a>'+
+        '<a style="'+b+'" href="https://www.tiktok.com/@novarise_games" target="_blank" rel="noopener" data-nrx="tiktok">TikTok</a>'+
+        '<a style="'+b+'" href="https://www.instagram.com/novarise_games/" target="_blank" rel="noopener" data-nrx="instagram">Instagram</a>'+
+        '<a style="'+b+'" href="https://novarisegames.github.io/'+(l==='es'?'':'en/')+'" target="_blank" rel="noopener" data-nrx="web">'+t.more+'</a></div>';
+      setTimeout(function(){document.querySelectorAll('.nrx-follow a').forEach(function(a){a.onclick=function(){count('demo-fin-'+game+'-'+a.dataset.nrx)}})},0);
+      return h},
+    track:count
+  };
+})();
+</script>
+</body></html>
