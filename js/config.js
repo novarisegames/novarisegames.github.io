@@ -18,7 +18,8 @@ window.PROMO = {
   url:"https://itch.io/s/239575/rebajas-de-invierno-novarise-winter-sale",
   texto:"❄️ Rebajas de invierno: Reinos de Leyenda y Tidebound a 0,99 $, o los dos por 1,49 $",
   texto_en:"❄️ Winter sale: Realms of Legend and Tidebound for $0.99, or both for $1.49",
-  boton:"Ver la oferta", boton_en:"See the deal"
+  boton:"Ver la oferta", boton_en:"See the deal",
+  precio:[["1,99 $","0,99 $"],["$1.99","$0.99"]]  // precio normal → rebajado en botones de compra
 };
 
 // Detalle de Navidad en el logo (se muestra solo entre estas fechas)

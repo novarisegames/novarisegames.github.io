@@ -59,7 +59,7 @@ if(car && (window.CARRUSEL||[]).length){
   track.innerHTML=CR.map((g,k)=>{
     const [lbl,cls]=ST[g.status]||['',''];
     const pg=tr(g,'pagina'), cover=BASE+tr(g,'portada');
-    const th=(g.capturas||[]).map(c=>`<button type="button" class="car-th" data-big="${BASE+c.grande}"><img src="${BASE+c.img}" alt="" loading="lazy" width="160" height="100"></button>`).join('');
+    const th=(g.capturas||[]).map((c,j)=>`<button type="button" class="car-th" data-big="${BASE+c.grande}" aria-label="${(LANG==='en'?'Screenshot ':'Captura ')+(j+1)+' · '+(g.nombre||g.titulo||'')}"><img src="${BASE+c.img}" alt="" loading="lazy" width="160" height="100"></button>`).join('');
     return `<article class="car-slide${k?'':' on'}" aria-roledescription="slide" aria-label="${k+1} / ${CR.length}: ${tr(g,'titulo')}"${k?' aria-hidden="true"':''} style="--ac:${g.color||'var(--gold)'}">
       <a class="car-main" href="${pg}" aria-label="${TX.open} ${tr(g,'titulo')}"><img src="${cover}" data-cover="${cover}" alt="${tr(g,'titulo')}" width="630" height="500"${k?' loading="lazy"':''}></a>
       <div class="car-info">
@@ -297,6 +297,14 @@ document.addEventListener('click',e=>{
 (function(){
   const P=window.PROMO; if(!P) return;
   const now=Date.now(); if(now<Date.parse(P.desde)||now>Date.parse(P.hasta)) return;
+
+  // Precio rebajado en los botones de compra mientras dure la oferta
+  if(P.precio){ document.querySelectorAll('a,button').forEach(el=>{
+    const w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT); const ns=[]; while(w.nextNode()) ns.push(w.currentNode);
+    ns.forEach(n=>{ const t=n.nodeValue; const m=P.precio.find(p=>t.indexOf(p[0])>=0); if(!m) return;
+      const i=t.indexOf(m[0]); const f=document.createDocumentFragment();
+      f.append(t.slice(0,i)); const s=document.createElement('s'); s.textContent=m[0]; s.style.opacity='.6'; f.append(s,' '+m[1]+t.slice(i+m[0].length)); n.replaceWith(f); });
+  }); }
   const key='promo-cerrada-'+P.id;
   try{ if(localStorage.getItem(key)) return; }catch(_){}
   const d=document.createElement('div'); d.className='promo-bar'; d.setAttribute('role','region'); d.setAttribute('aria-label',LANG==='en'?'Offer':'Oferta');
