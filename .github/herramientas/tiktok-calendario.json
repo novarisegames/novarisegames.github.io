@@ -1,0 +1,67 @@
+[
+ {
+  "fecha": "2026-12-27",
+  "video": "reto-cronomapa-mayas.mp4",
+  "programado": true
+ },
+ {
+  "fecha": "2026-12-29",
+  "video": "reto-cronomapa-vikingos.mp4",
+  "programado": true
+ },
+ {
+  "fecha": "2026-12-31",
+  "video": "reto-cronomapa-uluru.mp4",
+  "programado": true
+ },
+ {
+  "fecha": "2027-01-01",
+  "video": "reto-cronomapa-aztecas.mp4",
+  "programado": true
+ },
+ {
+  "fecha": "2027-01-03",
+  "video": "reto-cronomapa-samurais.mp4",
+  "programado": true
+ },
+ {
+  "fecha": "2027-01-04",
+  "hora": "18:30",
+  "video": "https://novarisegames.github.io/assets/promo/video/reto-cronomapa-dinos.mp4",
+  "titulo": "Reto: ¿dónde vivían los dinosaurios?",
+  "texto": "(revisar la pregunta del fotograma 1 s del vídeo antes de programar)",
+  "programado": true
+ },
+ {
+  "fecha": "2027-01-05",
+  "hora": "18:30",
+  "video": "https://novarisegames.github.io/assets/promo/video/reto-cronomapa-egipto.mp4",
+  "titulo": "Reto: ¿dónde están las pirámides?",
+  "texto": "¿Dónde están las pirámides de Guiza? 🏜️ Señálalo antes de que acabe la cuenta atrás. Reto de CRONOMAPA, juego gratis de historia y geografía para peques de 6 a 12. Enlace en el perfil 🔗 ¿Lo has acertado? 👇 #CRONOMAPA #reto #Egipto #piramides #aprenderjugando",
+  "programado": true
+ },
+ {
+  "fecha": "2027-01-06",
+  "hora": "18:30",
+  "video": "https://novarisegames.github.io/assets/promo/video/reto-cronomapa-roma.mp4",
+  "titulo": "Reto: ¿dónde está el Coliseo?",
+  "texto": "¿Dónde está el Coliseo? 🏛️ Señálalo antes de que acabe la cuenta atrás. Reto de CRONOMAPA, juego gratis de historia y geografía para peques de 6 a 12. Enlace en el perfil 🔗 ¿Lo has acertado? 👇 #CRONOMAPA #reto #Roma #historia #aprenderjugando",
+  "programado": false
+ },
+ {
+  "fecha": "2027-01-07",
+  "hora": "18:30",
+  "video": "https://novarisegames.github.io/assets/promo/video/reto-cronomapa-machu-picchu.mp4",
+  "titulo": "Reto: ¿dónde está Machu Picchu?",
+  "texto": "¿Dónde está Machu Picchu? ⛰️ Señálalo antes de que acabe la cuenta atrás. Reto de CRONOMAPA, juego gratis de historia y geografía para peques de 6 a 12. Enlace en el perfil 🔗 ¿Lo has acertado? 👇 #CRONOMAPA #reto #MachuPicchu #Peru #aprenderjugando",
+  "programado": false
+ },
+ {
+  "fecha": "2027-01-08",
+  "hora": "18:30",
+  "video": "https://novarisegames.github.io/assets/promo/video/reto-cronomapa-luna.mp4",
+  "titulo": "Reto: ¿desde dónde se despegó hacia la Luna?",
+  "texto": "¿Desde dónde despegó el cohete que llevó a los primeros astronautas a la Luna? 🚀 Señálalo antes de que acabe la cuenta atrás. Reto de CRONOMAPA, juego gratis de historia y geografía para peques de 6 a 12. Enlace en el perfil 🔗 ¿Lo has acertado? 👇 #CRONOMAPA #reto #Luna #Apolo11 #aprenderjugando",
+  "programado": false
+ }
+]
