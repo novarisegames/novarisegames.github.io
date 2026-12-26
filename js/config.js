@@ -25,6 +25,10 @@ window.PROMO = {
 window.NAVIDAD = { desde:"2026-12-01T00:00:00+01:00", hasta:"2027-01-07T00:00:00+01:00" };
 
 window.NOVEDADES = [
+  { fecha:"2026-12-26", etiqueta:"Nueva sección", etiqueta_en:"New section",
+    titulo:"Nace NovaRise Academy con un ebook de IA", titulo_en:"NovaRise Academy launches with an AI ebook",
+    texto:"Nuestra nueva sección para aprender con inteligencia artificial estrena su primer título: «ChatGPT y Claude desde cero», un ebook de 52 páginas con 100 prompts, plantillas y código comentado para crear, programar y automatizar. <a href=\"academy/\">Conócelo</a>.",
+    texto_en:"Our new section for learning with artificial intelligence launches its first title: «ChatGPT y Claude desde cero», a 52-page ebook in Spanish with 100 prompts, templates and commented code to create, program and automate. <a href=\"academy/\">Learn more</a>." },
   { fecha:"2026-12-12", etiqueta:"Nuevo juego", etiqueta_en:"New game",
     titulo:"¡Llega Nova Imperium, estrategia espacial multijugador!", titulo_en:"Nova Imperium is here: multiplayer space strategy!",
     texto:"Abrimos la alpha de nuestro juego más ambicioso: un universo persistente y gratis en el navegador donde cuatro razas se disputan cinco galaxias. Desarrolla tu planeta, investiga, construye flotas, explora con expediciones y forma alianzas con otros jugadores. <a href=\"nova-imperium/\">Descúbrelo</a>.",
