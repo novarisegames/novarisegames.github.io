@@ -27,3 +27,5 @@ https://novarisegames.github.io/demo/
 https://novarisegames.github.io/tidebound/demo/
 https://novarisegames.github.io/cronomapa/jugar/
 https://novarisegames.github.io/planeta-nova/jugar/
+https://novarisegames.github.io/nova/
+https://novarisegames.github.io/nova/privacidad/

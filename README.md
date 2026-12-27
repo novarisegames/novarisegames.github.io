@@ -49,6 +49,13 @@ en el kit de prensa y en los datos para Google (sameAs). Los clics se cuentan en
 red-facebook, red-instagram y red-tiktok. Las publicaciones se programan en Buffer; las imágenes que usan
 están en assets/promo/.
 
+## Nova (red social)
+
+`nova/` presenta la red social y `nova/privacidad/` explica sus datos. La aplicación funciona aparte, en
+https://nova-red-social.vercel.app, con su propio código y servidor. Hay accesos desde el menú, «Nuestros
+proyectos» y el pie de la portada. No se enlaza desde Academy ni desde los juegos infantiles porque es para
+personas de 14 años o más. GoatCounter cuenta los clics como `entrar-nova`. Las capturas están en `assets/img/nova/`.
+
 ## Horizonte Infinito
 
 [Horizonte Infinito](https://www.youtube.com/@horizonteinfinitonr) es el canal de divulgación científica de NovaRise Games.
