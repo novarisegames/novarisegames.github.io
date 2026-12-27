@@ -6,7 +6,7 @@
   const U={
     demoRL:BASE+'demo/', demoTB:BASE+'tidebound/demo/', playCM:BASE+'cronomapa/jugar/', pCM:HOME+'cronomapa/', instCM:HOME+'cronomapa/#instalar', guiaCM:BASE+'cronomapa/guia-docente.pdf', playPN:BASE+'planeta-nova/jugar/', pPN:HOME+'planeta-nova/', panelPN:BASE+'planeta-nova/jugar/docente.html', edu:BASE+(LANG==='en'?'en/educational-games/':'juegos-educativos/'),
     pRL:HOME+(LANG==='en'?'realms-of-legend/':'reinos-de-leyenda/'), pTB:HOME+'tidebound/',
-    itchRL:'https://novarisegames.itch.io/reinos-de-leyenda', itchTB:'https://novarisegames.itch.io/tidebound', itch:'https://novarisegames.itch.io',
+    itchRL:'https://novarisegames.itch.io/reinos-de-leyenda', itchTB:'https://novarisegames.itch.io/tidebound', itch:'https://novarisegames.itch.io', nova:'https://nova-red-social.vercel.app', pNova:BASE+'nova/', academy:BASE+'academy/', ebook:'https://go.hotmart.com/B109199286J',
     cronos:HOME+'#cronos', faq:HOME+'#faq', comunidad:HOME+(LANG==='en'?'community/':'comunidad/'), prensa:HOME+(LANG==='en'?'press/':'prensa/'),
     privacidad:HOME+(LANG==='en'?'privacy/':'privacidad/'), mail:'mailto:novarisegames26@gmail.com',
     fb:'https://www.facebook.com/novarisegames', ig:'https://www.instagram.com/novarise_games/', tt:'https://www.tiktok.com/@novarise_games',
@@ -54,6 +54,12 @@
     {id:'creaciones',k:['creaciones','creations','galactic worlds','recursos','recurso','assets','asset','sprites','sprite','pack','fondos','texturas','planetas png','resources','game assets'],
      r:L('En <b>Nuestras creaciones</b> publicamos recursos digitales hechos por NovaRise Games para quien crea juegos y contenido. El primero es <b>Galactic Worlds</b>: 50 planetas de ciencia ficción (150 sprites PNG con fondo transparente y licencia comercial) por 4,99 $ en itch.io, con una muestra gratis de 5 planetas.','In <b>Our creations</b> we publish digital resources made by NovaRise Games for people who make games and content. The first one is <b>Galactic Worlds</b>: 50 sci-fi planets (150 transparent PNG sprites with a commercial license) for $4.99 on itch.io, with a free 5-planet sample.'),
      b:[[L('Ver Nuestras creaciones','See Our creations'),U.creaciones],['Galactic Worlds · itch.io',U.itchGW]]},
+    {id:'nova',k:['red social','redes sociales propia','nova red','nova social','social network','chatear','chat','cortos','shorts','peliculas','pelicula','cine','movies','films','publicar','post','amigos','friends','crear cuenta'],
+     r:L('<b>Nova</b> es nuestra red social gratuita: publica textos, fotos y videos, mira cortos, ve películas libres y de dominio público, y chatea con tus amigos, todo con la misma cuenta. Se usa en el navegador y es para mayores de 14 años.','<b>Nova</b> is our free social network (in Spanish): post text, photos and videos, watch shorts, enjoy free and public-domain films, and chat with friends, all with one account. It runs in your browser and is for ages 14 and up.'),
+     b:[[L('Entrar en Nova','Open Nova'),U.nova],[L('Cómo es Nova','About Nova'),U.pNova]]},
+    {id:'academy',k:['academy','academia','ebook','libro','book','curso','course','inteligencia artificial','ia','ai','chatgpt','claude','prompts','automatizar','automation','aprender ia','hotmart','aprender chatgpt','aprender claude','aprender inteligencia artificial','learn ai','curso de ia'],
+     r:L('En <b>NovaRise Academy</b> está nuestro ebook <b>«ChatGPT y Claude desde cero»</b>: 52 páginas con 100 prompts, plantillas y código comentado para crear, programar y automatizar con IA, sin experiencia previa. Se compra en Hotmart, con acceso inmediato.','<b>NovaRise Academy</b> offers our ebook <b>«ChatGPT y Claude desde cero»</b> (in Spanish): 52 pages with 100 prompts, templates and commented code to create, program and automate with AI, no prior experience needed. It is sold on Hotmart with instant access.'),
+     b:[[L('Ver NovaRise Academy','See NovaRise Academy'),U.academy],[L('Ver el ebook en Hotmart','See the ebook on Hotmart'),U.ebook]]},
     {id:'cronos',k:['cronos','city','ciudad','proximo juego','proximamente','next game','upcoming','en desarrollo'],
      r:L('<b>Cronos City</b> es nuestro tercer juego: construyes una ciudad y la haces avanzar a través de las eras. Está en desarrollo, todavía sin fecha ni precio. Te avisaremos en redes y en itch.io.','<b>Cronos City</b> is our third game: you build a city and lead it through the ages. It\'s in development, with no date or price yet. We\'ll announce it on social media and itch.io.'),
      b:[[L('Ver Cronos City','See Cronos City'),U.cronos]]},
@@ -97,9 +103,12 @@
     {id:'gracias',k:['gracias','genial','perfecto','vale','ok','adios','hasta luego','thanks','thank you','great','bye'],
      r:L('¡A ti! Si quieres, prueba una demo gratis. ¡Que disfrutes! 🎮','You\'re welcome! Feel free to try a free demo. Have fun! 🎮')}
   ];
+  (function(){const P=window.PROMO;if(!P||!P.precio)return;const now=Date.now();if(now<new Date(P.desde).getTime()||now>new Date(P.hasta).getTime())return;
+    const d=new Date(P.hasta),f=d.toLocaleDateString(LANG==='en'?'en-GB':'es-ES',{day:'numeric',month:'long'});const it=INT.find(x=>x.id==='precio');if(!it)return;
+    it.r+=L(` 🎁 <b>Ahora están rebajados a 0,99 $</b> cada uno, o los dos por 1,49 $, hasta el ${f}.`,` 🎁 <b>They're on sale now for $0.99</b> each, or both for $1.49, until ${f}.`)})();
   const CHIPS=L(
-    [['🚀 Nova Imperium (nuevo)','ni'],['🎓 Juegos educativos (gratis)','edu'],['¿Cómo juego gratis?','demo'],['¿Cuánto cuesta?','precio'],['¿Cómo compro?','comprar'],['¿Funciona en el móvil?','disp'],['Idiomas','idioma'],['Contactar','contacto']],
-    [['🚀 Nova Imperium (new)','ni'],['🎓 Educational games (free)','edu'],['How do I play for free?','demo'],['How much is it?','precio'],['How do I buy?','comprar'],['Does it work on mobile?','disp'],['Languages','idioma'],['Contact','contacto']]);
+    [['🚀 Nova Imperium (nuevo)','ni'],['💬 Nova, la red social','nova'],['📘 Ebook de IA','academy'],['🎓 Juegos educativos (gratis)','edu'],['¿Cómo juego gratis?','demo'],['¿Cuánto cuesta?','precio'],['¿Cómo compro?','comprar'],['¿Funciona en el móvil?','disp'],['Idiomas','idioma'],['Contactar','contacto']],
+    [['🚀 Nova Imperium (new)','ni'],['💬 Nova social network','nova'],['📘 AI ebook','academy'],['🎓 Educational games (free)','edu'],['How do I play for free?','demo'],['How much is it?','precio'],['How do I buy?','comprar'],['Does it work on mobile?','disp'],['Languages','idioma'],['Contact','contacto']]);
   const norm=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9ñ\s]/g,' ').replace(/\s+/g,' ').trim();
   function lev(a,b){if(Math.abs(a.length-b.length)>1)return 9;const d=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){let p=d[0];d[0]=i;for(let j=1;j<=b.length;j++){const t=d[j];d[j]=Math.min(d[j]+1,d[j-1]+1,p+(a[i-1]===b[j-1]?0:1));p=t}}return d[b.length]}
   function match(q){
