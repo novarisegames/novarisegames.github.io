@@ -54,7 +54,7 @@
   "video": "https://novarisegames.github.io/assets/promo/video/reto-cronomapa-machu-picchu.mp4",
   "titulo": "Reto: ¿dónde está Machu Picchu?",
   "texto": "¿Dónde está Machu Picchu? ⛰️ Señálalo antes de que acabe la cuenta atrás. Reto de CRONOMAPA, juego gratis de historia y geografía para peques de 6 a 12. Enlace en el perfil 🔗 ¿Lo has acertado? 👇 #CRONOMAPA #reto #MachuPicchu #Peru #aprenderjugando",
-  "programado": false
+  "programado": true
  },
  {
   "fecha": "2027-01-08",
@@ -62,6 +62,38 @@
   "video": "https://novarisegames.github.io/assets/promo/video/reto-cronomapa-luna.mp4",
   "titulo": "Reto: ¿desde dónde se despegó hacia la Luna?",
   "texto": "¿Desde dónde despegó el cohete que llevó a los primeros astronautas a la Luna? 🚀 Señálalo antes de que acabe la cuenta atrás. Reto de CRONOMAPA, juego gratis de historia y geografía para peques de 6 a 12. Enlace en el perfil 🔗 ¿Lo has acertado? 👇 #CRONOMAPA #reto #Luna #Apolo11 #aprenderjugando",
+  "programado": true
+ },
+ {
+  "fecha": "2027-01-09",
+  "hora": "18:30",
+  "video": "https://novarisegames.github.io/assets/promo/video/reto-cronomapa-olimpia.mp4",
+  "titulo": "Reto: ¿dónde fueron los primeros Juegos Olímpicos?",
+  "texto": "¿Dónde se celebraron los primeros Juegos Olímpicos? 🏅 Señálalo antes de que acabe la cuenta atrás. Reto de CRONOMAPA, juego gratis de historia y geografía para peques de 6 a 12. Enlace en el perfil 🔗 ¿Lo has acertado? 👇 #CRONOMAPA #reto #JuegosOlimpicos #Grecia #aprenderjugando",
+  "programado": false
+ },
+ {
+  "fecha": "2027-01-10",
+  "hora": "18:30",
+  "video": "https://novarisegames.github.io/assets/promo/video/reto-cronomapa-mesopotamia.mp4",
+  "titulo": "Reto: ¿dónde estaba Ur?",
+  "texto": "¿Dónde estaba Ur, una de las primeras ciudades del mundo? 🏺 Señálalo antes de que acabe la cuenta atrás. Reto de CRONOMAPA, juego gratis de historia y geografía para peques de 6 a 12. Enlace en el perfil 🔗 ¿Lo has acertado? 👇 #CRONOMAPA #reto #Mesopotamia #historia #aprenderjugando",
+  "programado": false
+ },
+ {
+  "fecha": "2027-01-11",
+  "hora": "18:30",
+  "video": "https://novarisegames.github.io/assets/promo/video/reto-cronomapa-samarcanda.mp4",
+  "titulo": "Reto: ¿dónde está Samarcanda?",
+  "texto": "¿Dónde está Samarcanda, la joya de la Ruta de la Seda? 🐫 Señálalo antes de que acabe la cuenta atrás. Reto de CRONOMAPA, juego gratis de historia y geografía para peques de 6 a 12. Enlace en el perfil 🔗 ¿Lo has acertado? 👇 #CRONOMAPA #reto #RutaDeLaSeda #historia #aprenderjugando",
+  "programado": false
+ },
+ {
+  "fecha": "2027-01-12",
+  "hora": "18:30",
+  "video": "https://novarisegames.github.io/assets/promo/video/reto-cronomapa-colon.mp4",
+  "titulo": "Reto: ¿a dónde llegó Colón en 1492?",
+  "texto": "¿A dónde llegó Colón en 1492? ⛵ Señálalo antes de que acabe la cuenta atrás. Reto de CRONOMAPA, juego gratis de historia y geografía para peques de 6 a 12. Enlace en el perfil 🔗 ¿Lo has acertado? 👇 #CRONOMAPA #reto #Colon #historia #aprenderjugando",
   "programado": false
  }
 ]
