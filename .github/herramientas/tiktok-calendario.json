@@ -70,7 +70,7 @@
   "video": "https://novarisegames.github.io/assets/promo/video/reto-cronomapa-olimpia.mp4",
   "titulo": "Reto: ¿dónde fueron los primeros Juegos Olímpicos?",
   "texto": "¿Dónde se celebraron los primeros Juegos Olímpicos? 🏅 Señálalo antes de que acabe la cuenta atrás. Reto de CRONOMAPA, juego gratis de historia y geografía para peques de 6 a 12. Enlace en el perfil 🔗 ¿Lo has acertado? 👇 #CRONOMAPA #reto #JuegosOlimpicos #Grecia #aprenderjugando",
-  "programado": false
+  "programado": true
  },
  {
   "fecha": "2027-01-10",
@@ -78,7 +78,7 @@
   "video": "https://novarisegames.github.io/assets/promo/video/reto-cronomapa-mesopotamia.mp4",
   "titulo": "Reto: ¿dónde estaba Ur?",
   "texto": "¿Dónde estaba Ur, una de las primeras ciudades del mundo? 🏺 Señálalo antes de que acabe la cuenta atrás. Reto de CRONOMAPA, juego gratis de historia y geografía para peques de 6 a 12. Enlace en el perfil 🔗 ¿Lo has acertado? 👇 #CRONOMAPA #reto #Mesopotamia #historia #aprenderjugando",
-  "programado": false
+  "programado": true
  },
  {
   "fecha": "2027-01-11",
@@ -86,7 +86,7 @@
   "video": "https://novarisegames.github.io/assets/promo/video/reto-cronomapa-samarcanda.mp4",
   "titulo": "Reto: ¿dónde está Samarcanda?",
   "texto": "¿Dónde está Samarcanda, la joya de la Ruta de la Seda? 🐫 Señálalo antes de que acabe la cuenta atrás. Reto de CRONOMAPA, juego gratis de historia y geografía para peques de 6 a 12. Enlace en el perfil 🔗 ¿Lo has acertado? 👇 #CRONOMAPA #reto #RutaDeLaSeda #historia #aprenderjugando",
-  "programado": false
+  "programado": true
  },
  {
   "fecha": "2027-01-12",
@@ -94,6 +94,38 @@
   "video": "https://novarisegames.github.io/assets/promo/video/reto-cronomapa-colon.mp4",
   "titulo": "Reto: ¿a dónde llegó Colón en 1492?",
   "texto": "¿A dónde llegó Colón en 1492? ⛵ Señálalo antes de que acabe la cuenta atrás. Reto de CRONOMAPA, juego gratis de historia y geografía para peques de 6 a 12. Enlace en el perfil 🔗 ¿Lo has acertado? 👇 #CRONOMAPA #reto #Colon #historia #aprenderjugando",
+  "programado": false
+ },
+ {
+  "fecha": "2027-01-13",
+  "hora": "18:30",
+  "video": "https://novarisegames.github.io/assets/promo/video/reto-cronomapa-gran-zimbabue.mp4",
+  "titulo": "Reto: ¿dónde está Gran Zimbabue?",
+  "texto": "¿Dónde está Gran Zimbabue, la ciudad de muros de piedra? 🧱 Señálalo antes de que acabe la cuenta atrás. Reto de CRONOMAPA, juego gratis de historia y geografía para peques de 6 a 12. Enlace en el perfil 🔗 ¿Lo has acertado? 👇 #CRONOMAPA #reto #Africa #historia #aprenderjugando",
+  "programado": false
+ },
+ {
+  "fecha": "2027-01-14",
+  "hora": "18:30",
+  "video": "https://novarisegames.github.io/assets/promo/video/reto-cronomapa-tombuctu.mp4",
+  "titulo": "Reto: ¿dónde está Tombuctú?",
+  "texto": "¿Dónde está Tombuctú, la ciudad de las bibliotecas? 📜 Señálalo antes de que acabe la cuenta atrás. Reto de CRONOMAPA, juego gratis de historia y geografía para peques de 6 a 12. Enlace en el perfil 🔗 ¿Lo has acertado? 👇 #CRONOMAPA #reto #Mali #historia #aprenderjugando",
+  "programado": false
+ },
+ {
+  "fecha": "2027-01-15",
+  "hora": "18:30",
+  "video": "https://novarisegames.github.io/assets/promo/video/reto-cronomapa-pascua-2.mp4",
+  "titulo": "Reto: ¿de qué país es la Isla de Pascua?",
+  "texto": "¿A qué país pertenece la Isla de Pascua? 🗿 Señálalo antes de que acabe la cuenta atrás. Reto de CRONOMAPA, juego gratis de historia y geografía para peques de 6 a 12. Enlace en el perfil 🔗 ¿Lo has acertado? 👇 #CRONOMAPA #reto #IslaDePascua #Chile #aprenderjugando",
+  "programado": false
+ },
+ {
+  "fecha": "2027-01-16",
+  "hora": "18:30",
+  "video": "https://novarisegames.github.io/assets/promo/video/reto-cronomapa-alhambra-2.mp4",
+  "titulo": "Reto: ¿en qué ciudad está la Alhambra?",
+  "texto": "¿En qué ciudad española está la Alhambra? 🕌 Señálalo antes de que acabe la cuenta atrás. Reto de CRONOMAPA, juego gratis de historia y geografía para peques de 6 a 12. Enlace en el perfil 🔗 ¿Lo has acertado? 👇 #CRONOMAPA #reto #Alhambra #Granada #aprenderjugando",
   "programado": false
  }
 ]
